@@ -55,7 +55,8 @@ const journals = [
     level: "综合科学期刊",
     aliases: ["Proceedings of the National Academy of Sciences"],
     tags: ["英文", "综合科学", "社会科学", "经济学", "劳动市场", "美国政府经济学家"],
-    description: "综合性同行评审期刊，涵盖自然科学和社会科学，可检索经济学、人口与劳动市场等跨学科研究。"
+    description: "综合性同行评审期刊，涵盖自然科学和社会科学，可检索经济学、人口与劳动市场等跨学科研究。 Publisher: National Academy of Sciences.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/101ea920-510c-4d97-8ccc-c305100f780a-01d726c5f0/recently-added/1" }]
   },
   {
     title: "Monthly Labor Review / 劳工月评",
@@ -65,7 +66,8 @@ const journals = [
     level: "BLS 研究刊物 / 开放",
     aliases: ["MLR", "美国劳工统计局月刊"],
     tags: ["英文", "劳动经济学", "就业", "工资", "价格", "统计方法", "美国政府经济学家"],
-    description: "美国劳工统计局的研究刊物，发布劳动市场、工资、价格、生产率和统计测量方面的分析。"
+    description: "美国劳工统计局的研究刊物，发布劳动市场、工资、价格、生产率和统计测量方面的分析。 Publisher: U.S. Bureau of Labor Statistics (U.S. Department of Labor).",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/1806a2fd-e7ae-4330-8984-3d21d58adeff-01d726c6bb/recently-added/1" }]
   },
   {
     title: "AEA JOE / 经济学家招聘",
@@ -214,51 +216,50 @@ const journals = [
     category: "经济学综合",
     url: "https://www.aeaweb.org/journals/aer",
     issueUrl: "https://www.aeaweb.org/journals/aer/current-issue",
-    rssUrl: "https://www.aeaweb.org/research/rss-feed",
-    rssLabel: "AEA RSS",
     level: "Top",
     tags: ["经济学", "综合", "实证", "理论"],
-    description: "经济学综合顶刊，适合宏观、微观、发展、政治经济学等高质量研究；订阅源使用 AEA 研究动态。"
+    description: "经济学综合顶刊，适合宏观、微观、发展、政治经济学等高质量研究。 Publisher: American Economic Association.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/1cdb35f2-b181-4508-8c20-71ae79f00920-01d7269258/recently-added/1" }]
   },
   {
     title: "Quarterly Journal of Economics",
     category: "经济学综合",
     url: "https://academic.oup.com/qje",
     issueUrl: "https://academic.oup.com/qje/issue",
-    rssUrl: "https://academic.oup.com/rss/site_5504/3365.xml",
     level: "Top",
     tags: ["经济学", "发展", "政治经济学", "劳动"],
-    description: "经济学顶刊，重视问题意识、识别策略和机制解释。"
+    description: "经济学顶刊，重视问题意识、识别策略和机制解释。 Publisher: Oxford University Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/8b55f193-f56b-4356-8799-fe41aae46902-01d726c706/recently-added/1" }]
   },
   {
     title: "Journal of Political Economy",
     category: "经济学综合",
     url: "https://www.journals.uchicago.edu/journals/jpe/about",
     issueUrl: "https://www.journals.uchicago.edu/toc/jpe/current",
-    rssUrl: "https://www.journals.uchicago.edu/action/showFeed?type=etoc&feed=rss&jc=jpe",
     level: "Top",
     tags: ["经济学", "理论", "产业", "政治经济学"],
-    description: "经济学顶刊，理论和结构化实证研究都很强。"
+    description: "经济学顶刊，理论和结构化实证研究都很强。 Publisher: University of Chicago Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/24033a33-e2b9-47a4-a0ff-25b57d08aa64-01d726c768/recently-added/1" }]
   },
   {
     title: "Econometrica",
     category: "经济学综合",
     url: "https://www.econometricsociety.org/publications/econometrica",
     issueUrl: "https://onlinelibrary.wiley.com/toc/14680262/current",
-    rssUrl: "https://onlinelibrary.wiley.com/feed/14680262/most-recent",
     level: "Top",
     tags: ["计量", "经济理论", "方法"],
-    description: "计量经济学与经济理论顶级期刊。"
+    description: "计量经济学与经济理论顶级期刊。 Publisher: The Econometric Society (online publication by Wiley).",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/6700ab94-b061-47b9-866b-394e3193e844-01d726c7a7/recently-added/1" }]
   },
   {
     title: "Review of Economic Studies",
     category: "经济学综合",
     url: "https://academic.oup.com/restud",
     issueUrl: "https://academic.oup.com/restud/issue",
-    rssUrl: "https://academic.oup.com/rss/site_5508/3369.xml",
     level: "Top",
     tags: ["经济学", "理论", "实证", "宏观", "微观"],
-    description: "经济学 Top 5 期刊之一，覆盖理论、实证、宏观、微观和政治经济学等方向。"
+    description: "经济学 Top 5 期刊之一，覆盖理论、实证、宏观、微观和政治经济学等方向。 Publisher: Oxford University Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/6e297d36-66d1-498e-8e65-b60f002787b8-01d726c7ec/recently-added/1" }]
   },
   {
     title: "Review of Economics and Statistics",
@@ -267,167 +268,168 @@ const journals = [
     issueUrl: "https://direct.mit.edu/rest/issue",
     level: "Leading",
     tags: ["应用经济", "因果推断", "政策评估"],
-    description: "应用经济学和政策评估常用目标期刊。"
+    description: "应用经济学和政策评估常用目标期刊。 Publisher: MIT Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/17fcd052-98be-41be-b0fd-bea49f9b9e82-01d726c83d/recently-added/1" }]
   },
   {
     title: "The Economic Journal",
     category: "经济学综合",
     url: "https://academic.oup.com/ej",
     issueUrl: "https://academic.oup.com/ej/issue",
-    rssUrl: "https://academic.oup.com/rss/site_6182/4014.xml",
     level: "Leading",
     tags: ["经济学", "综合", "应用经济", "理论"],
-    description: "英国皇家经济学会期刊，覆盖经济学理论、实证和政策研究。"
+    description: "英国皇家经济学会期刊，覆盖经济学理论、实证和政策研究。 Publisher: Oxford University Press (on behalf of the Royal Economic Society).",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/ca5c4e68-4d2e-4b8c-b499-0e6db214e918-01d726c885/recently-added/1" }]
   },
   {
     title: "International Economic Review",
     category: "经济学综合",
     url: "https://onlinelibrary.wiley.com/journal/14682354",
     issueUrl: "https://onlinelibrary.wiley.com/toc/14682354/current",
-    rssUrl: "https://onlinelibrary.wiley.com/feed/14682354/most-recent",
     level: "Leading",
     tags: ["经济学", "综合", "理论", "实证"],
-    description: "经济学综合性重要期刊，发表理论、计量、宏观、微观和国际经济研究。"
+    description: "经济学综合性重要期刊，发表理论、计量、宏观、微观和国际经济研究。 Publisher: Wiley.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/38d2d559-374e-48f6-96b9-eeb36fe4319b-01d726c91f/recently-added/1" }]
   },
   {
     title: "Journal of the European Economic Association",
     category: "经济学综合",
     url: "https://academic.oup.com/jeea",
     issueUrl: "https://academic.oup.com/jeea/issue",
-    rssUrl: "https://academic.oup.com/rss/site_5571/3427.xml",
     level: "Leading",
     tags: ["经济学", "欧洲", "综合", "实证", "理论"],
-    description: "欧洲经济学会旗舰期刊，覆盖经济学各主要领域的前沿研究。"
+    description: "欧洲经济学会旗舰期刊，覆盖经济学各主要领域的前沿研究。 Publisher: Oxford University Press (on behalf of the European Economic Association).",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/be6d3e3a-eb22-450d-9255-58dae309e40b-01d726c964/recently-added/1" }]
   },
   {
     title: "The RAND Journal of Economics",
     category: "产业组织与应用微观",
     url: "https://onlinelibrary.wiley.com/journal/17562171",
     issueUrl: "https://onlinelibrary.wiley.com/toc/17562171/current",
-    rssUrl: "https://onlinelibrary.wiley.com/feed/17562171/most-recent",
     level: "Leading",
     tags: ["产业组织", "微观", "规制", "市场结构"],
-    description: "产业组织、规制经济学和应用微观理论的重要期刊。"
+    description: "产业组织、规制经济学和应用微观理论的重要期刊。 Publisher: Wiley.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/cf70c70d-d027-4027-83b5-9c90f7acc930-01d726c9e7/recently-added/1" }]
   },
   {
     title: "Journal of Development Economics",
     category: "发展与区域",
     url: "https://www.sciencedirect.com/journal/journal-of-development-economics",
     issueUrl: "https://www.sciencedirect.com/journal/journal-of-development-economics/issues",
-    rssUrl: "https://rss.sciencedirect.com/publication/science/03043878",
     level: "Leading",
     tags: ["发展经济学", "制度", "贫困", "贸易"],
-    description: "发展经济学核心期刊，适合国家、地区与制度议题。"
+    description: "发展经济学核心期刊，适合国家、地区与制度议题。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/029d1e8e-1a70-45fe-b5d0-2681c2ed1066-01d726ca1e/recently-added/1" }]
   },
   {
     title: "Journal of International Economics",
     category: "国际经济与贸易",
     url: "https://www.sciencedirect.com/journal/journal-of-international-economics",
     issueUrl: "https://www.sciencedirect.com/journal/journal-of-international-economics/issues",
-    rssUrl: "https://rss.sciencedirect.com/publication/science/00221996",
     level: "Leading",
     tags: ["国际经济", "贸易", "汇率", "开放经济"],
-    description: "国际贸易、国际金融和开放宏观经济学重要期刊。"
+    description: "国际贸易、国际金融和开放宏观经济学重要期刊。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/8986ba20-e420-4946-af67-13c9c4648867-01d726ca82/recently-added/1" }]
   },
   {
     title: "Journal of Public Economics",
     category: "公共经济",
     url: "https://www.sciencedirect.com/journal/journal-of-public-economics",
     issueUrl: "https://www.sciencedirect.com/journal/journal-of-public-economics/issues",
-    rssUrl: "https://rss.sciencedirect.com/publication/science/00472727",
     level: "Leading",
     tags: ["公共经济", "财政", "税收", "政策评估"],
-    description: "公共经济学、财政、税收、福利政策和政策评估研究重要期刊。"
+    description: "公共经济学、财政、税收、福利政策和政策评估研究重要期刊。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/c57010e7-90be-498a-9843-70b25594d323-01d726cae0/recently-added/1" }]
   },
   {
     title: "Journal of Monetary Economics",
     category: "宏观与金融",
     url: "https://www.sciencedirect.com/journal/journal-of-monetary-economics",
     issueUrl: "https://www.sciencedirect.com/journal/journal-of-monetary-economics/issues",
-    rssUrl: "https://rss.sciencedirect.com/publication/science/03043932",
     level: "Leading",
     tags: ["宏观", "货币", "金融", "中央银行"],
-    description: "货币经济学、宏观经济学和金融宏观研究重要期刊。"
+    description: "货币经济学、宏观经济学和金融宏观研究重要期刊。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/5dfcc434-e3e6-4a32-9255-ade540d5e5d5-01d726cb21/recently-added/1" }]
   },
   {
     title: "Journal of Econometrics",
     category: "计量与方法",
     url: "https://www.sciencedirect.com/journal/journal-of-econometrics",
     issueUrl: "https://www.sciencedirect.com/journal/journal-of-econometrics/issues",
-    rssUrl: "https://rss.sciencedirect.com/publication/science/03044076",
     level: "Leading",
     tags: ["计量", "方法", "统计", "因果推断"],
-    description: "计量经济学理论、方法和应用计量研究核心期刊。"
+    description: "计量经济学理论、方法和应用计量研究核心期刊。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/014016fc-d2af-4bdf-b8cf-d36cd83bf274-01d726cb5d/recently-added/1" }]
   },
   {
     title: "Journal of Finance",
     category: "金融学",
     url: "https://onlinelibrary.wiley.com/journal/15406261",
     issueUrl: "https://onlinelibrary.wiley.com/toc/15406261/current",
-    rssUrl: "https://onlinelibrary.wiley.com/feed/15406261/most-recent",
     level: "Top",
     tags: ["金融", "资产定价", "公司金融", "市场"],
-    description: "金融学顶级期刊，覆盖资产定价、公司金融、市场微观结构和金融中介等方向。"
+    description: "金融学顶级期刊，覆盖资产定价、公司金融、市场微观结构和金融中介等方向。 Publisher: Wiley (on behalf of the American Finance Association).",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/3e1801c6-8779-4869-b548-f72908181ac2-01d726cc81/recently-added/1" }]
   },
   {
     title: "Journal of Financial Economics",
     category: "金融学",
     url: "https://www.sciencedirect.com/journal/journal-of-financial-economics",
     issueUrl: "https://www.sciencedirect.com/journal/journal-of-financial-economics/issues",
-    rssUrl: "https://rss.sciencedirect.com/publication/science/0304405X",
     level: "Top",
     tags: ["金融", "公司金融", "资产定价", "治理"],
-    description: "金融经济学顶级期刊，适合公司金融、资产定价、并购、治理和资本市场研究。"
+    description: "金融经济学顶级期刊，适合公司金融、资产定价、并购、治理和资本市场研究。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/4a773346-3600-408e-9d34-83aa1ed9027c-01d726ccdb/recently-added/1" }]
   },
   {
     title: "The Review of Financial Studies",
     category: "金融学",
     url: "https://academic.oup.com/rfs",
     issueUrl: "https://academic.oup.com/rfs/issue",
-    rssUrl: "https://academic.oup.com/rss/site_5511/3372.xml",
     level: "Top",
     tags: ["金融", "资产定价", "公司金融", "风险"],
-    description: "金融学顶级期刊之一，覆盖资产定价、公司金融、风险管理和金融市场。"
+    description: "金融学顶级期刊之一，覆盖资产定价、公司金融、风险管理和金融市场。 Publisher: Oxford University Press (on behalf of the Society for Financial Studies).",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/a6be4473-f783-4ca1-b3b2-5b476707c7d9-01d726cd03/recently-added/1" }]
   },
   {
     title: "Journal of Financial and Quantitative Analysis",
     category: "金融学",
     url: "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis",
     issueUrl: "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/latest-issue",
-    rssUrl: "https://www.cambridge.org/core/rss/product/id/FB35548FF614F4556E96D01FA2CB412E",
     level: "Leading",
     tags: ["金融", "数量金融", "公司金融", "资产定价"],
-    description: "金融学重要期刊，强调数量分析、公司金融、资产定价和金融市场研究。"
+    description: "金融学重要期刊，强调数量分析、公司金融、资产定价和金融市场研究。 Publisher: Cambridge University Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/ca8cef95-ef6d-4cfa-886a-f4dfb0e3a89e-01d726cd50/recently-added/1" }]
   },
   {
     title: "Review of Finance",
     category: "金融学",
     url: "https://academic.oup.com/rof",
     issueUrl: "https://academic.oup.com/rof/issue",
-    rssUrl: "https://academic.oup.com/rss/site_5510/3371.xml",
     level: "Leading",
     tags: ["金融", "欧洲金融", "公司金融", "资产定价"],
-    description: "欧洲金融协会期刊，覆盖公司金融、资产定价、金融机构和市场研究。"
+    description: "欧洲金融协会期刊，覆盖公司金融、资产定价、金融机构和市场研究。 Publisher: Oxford University Press (on behalf of the European Finance Association).",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/d34ebbc4-68d5-41e6-945a-81934a2fc32a-01d726cda1/recently-added/1" }]
   },
   {
     title: "Journal of Accounting and Economics",
     category: "会计学",
     url: "https://www.sciencedirect.com/journal/journal-of-accounting-and-economics",
     issueUrl: "https://www.sciencedirect.com/journal/journal-of-accounting-and-economics/issues",
-    rssUrl: "https://rss.sciencedirect.com/publication/science/01654101",
     level: "Top",
     tags: ["会计", "财务报告", "公司治理", "资本市场"],
-    description: "会计学顶级期刊，侧重会计信息、资本市场、公司治理和契约理论。"
+    description: "会计学顶级期刊，侧重会计信息、资本市场、公司治理和契约理论。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/c6f5435a-cf61-4bc0-ac39-1f2ff1f90514-01d726d1dc/recently-added/1" }]
   },
   {
     title: "Journal of Accounting Research",
     category: "会计学",
     url: "https://onlinelibrary.wiley.com/journal/1475679x",
     issueUrl: "https://onlinelibrary.wiley.com/toc/1475679x/current",
-    rssUrl: "https://onlinelibrary.wiley.com/feed/1475679x/most-recent",
     level: "Top",
     tags: ["会计", "审计", "信息披露", "资本市场"],
-    description: "会计学顶级期刊，覆盖财务会计、审计、信息披露和资本市场研究。"
+    description: "会计学顶级期刊，覆盖财务会计、审计、信息披露和资本市场研究。 Publisher: Wiley.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/edc04a7c-0375-40ae-ae19-eeb9f2e3b3c0-01d726d326/recently-added/1" }]
   },
   {
     title: "The Accounting Review",
@@ -436,17 +438,18 @@ const journals = [
     issueUrl: "https://publications.aaahq.org/accounting-review/issue",
     level: "Top",
     tags: ["会计", "审计", "披露", "治理"],
-    description: "美国会计学会旗舰期刊，发表财务会计、管理会计、审计和税务等方向研究。"
+    description: "美国会计学会旗舰期刊，发表财务会计、管理会计、审计和税务等方向研究。 Publisher: American Accounting Association.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/eeb4426d-8097-4ff7-98d6-839c9ca5c7c7-01d726d454/recently-added/1" }]
   },
   {
     title: "Contemporary Accounting Research",
     category: "会计学",
     url: "https://onlinelibrary.wiley.com/journal/19113846",
     issueUrl: "https://onlinelibrary.wiley.com/toc/19113846/current",
-    rssUrl: "https://onlinelibrary.wiley.com/feed/19113846/most-recent",
     level: "Leading",
     tags: ["会计", "公司治理", "信息披露", "审计"],
-    description: "会计学重要期刊，覆盖财务会计、审计、治理和资本市场等主题。"
+    description: "会计学重要期刊，覆盖财务会计、审计、治理和资本市场等主题。 Publisher: Wiley.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/d2e0dfe6-7c70-4201-a9fc-d9cc3500a86b-01d726d519/recently-added/1" }]
   },
   {
     title: "Review of Accounting Studies",
@@ -455,7 +458,8 @@ const journals = [
     issueUrl: "https://link.springer.com/journal/11142/volumes-and-issues",
     level: "Leading",
     tags: ["会计", "信息披露", "公司治理", "实证"],
-    description: "会计学重要期刊，侧重实证会计、信息披露、公司治理和资本市场研究。"
+    description: "会计学重要期刊，侧重实证会计、信息披露、公司治理和资本市场研究。 Publisher: Springer Nature.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/fb538963-a73d-47ae-809d-07abeabcdd44-01d726d570/recently-added/1" }]
   },
   {
     title: "World Development",
@@ -464,7 +468,8 @@ const journals = [
     issueUrl: "https://www.sciencedirect.com/journal/world-development/issues",
     level: "Leading",
     tags: ["发展", "全球南方", "治理", "政策"],
-    description: "发展研究、国际发展政策和区域研究的重要期刊。"
+    description: "发展研究、国际发展政策和区域研究的重要期刊。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/d34cb5f2-29a3-4672-a69f-37e178c0cabd-01d726d5b8/recently-added/1" }]
   },
   {
     title: "Regional Studies",
@@ -473,7 +478,8 @@ const journals = [
     issueUrl: "https://www.tandfonline.com/toc/cres20/current",
     level: "Leading",
     tags: ["区域经济", "城市", "创新", "韧性"],
-    description: "区域经济、城市和空间发展研究常用期刊。"
+    description: "区域经济、城市和空间发展研究常用期刊。 Publisher: Taylor & Francis.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/23e7a25e-b995-48f8-bb31-ba055d6373e8-01d726d5fc/recently-added/1" }]
   },
   {
     title: "Journal of Regional Science",
@@ -482,7 +488,8 @@ const journals = [
     issueUrl: "https://onlinelibrary.wiley.com/toc/14679787/current",
     level: "Field",
     tags: ["区域科学", "空间计量", "城市"],
-    description: "区域科学和空间经济分析期刊。"
+    description: "区域科学和空间经济分析期刊。 Publisher: Wiley.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/d2811df9-5fe2-4123-b9ad-ca0d5b306dd1-01d726d651/recently-added/1" }]
   },
   {
     title: "The China Quarterly",
@@ -491,7 +498,8 @@ const journals = [
     issueUrl: "https://www.cambridge.org/core/journals/china-quarterly/latest-issue",
     level: "Leading",
     tags: ["中国研究", "政治", "社会", "区域国别"],
-    description: "国际中国研究核心期刊，政治、社会、经济和历史议题均覆盖。"
+    description: "国际中国研究核心期刊，政治、社会、经济和历史议题均覆盖。 Publisher: Cambridge University Press (on behalf of SOAS University of London).",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/f35f2243-ccf8-49e8-87f3-1fb1320af29b-01d726d6b1/recently-added/1" }]
   },
   {
     title: "Journal of Contemporary China",
@@ -500,7 +508,8 @@ const journals = [
     issueUrl: "https://www.tandfonline.com/toc/cjcc20/current",
     level: "Leading",
     tags: ["中国研究", "政策", "国际关系", "政治经济"],
-    description: "当代中国政治、经济、外交和社会研究的重要期刊。"
+    description: "当代中国政治、经济、外交和社会研究的重要期刊。 Publisher: Taylor & Francis.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/fd7e9ba7-20d7-404c-a87b-032acf7b7a1c-01d726d766/recently-added/1" }]
   },
   {
     title: "Modern Asian Studies",
@@ -509,7 +518,8 @@ const journals = [
     issueUrl: "https://www.cambridge.org/core/journals/modern-asian-studies/all-issues",
     level: "Leading",
     tags: ["亚洲研究", "历史", "人类学", "区域国别"],
-    description: "亚洲区域研究经典期刊，适合跨学科区域研究。"
+    description: "亚洲区域研究经典期刊，适合跨学科区域研究。 Publisher: Cambridge University Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/75c190bb-6e07-4bec-b171-5e8734c0b886-01d726d7a4/recently-added/1" }]
   },
   {
     title: "Pacific Affairs",
@@ -518,7 +528,8 @@ const journals = [
     issueUrl: "https://pacificaffairs.ubc.ca/issues/recent-issues/",
     level: "Field",
     tags: ["亚太", "区域国别", "国际关系"],
-    description: "亚太政治经济、国际关系和区域研究期刊。"
+    description: "亚太政治经济、国际关系和区域研究期刊。 Publisher: University of British Columbia.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/024c7fc1-5112-4d21-9b1b-c72fe095400f-01d726d7f8/recently-added/1" }]
   },
   {
     title: "Asian Survey",
@@ -527,7 +538,8 @@ const journals = [
     issueUrl: "https://online.ucpress.edu/as/issue",
     level: "Field",
     tags: ["亚洲", "政治", "区域国别"],
-    description: "亚洲各国政治经济动态和区域比较研究。"
+    description: "亚洲各国政治经济动态和区域比较研究。 Publisher: University of California Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/bb0c107e-ebed-4252-84d2-64b4858224e6-01d726d850/recently-added/1" }]
   },
   {
     title: "International Organization",
@@ -536,7 +548,8 @@ const journals = [
     issueUrl: "https://www.cambridge.org/core/journals/international-organization/latest-issue",
     level: "Top",
     tags: ["国际关系", "政治经济", "制度", "贸易"],
-    description: "国际关系和国际政治经济学顶级期刊。"
+    description: "国际关系和国际政治经济学顶级期刊。 Publisher: Cambridge University Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/16f9c0be-e0e0-48f8-a781-90ea31d2873a-01d726d89f/recently-added/1" }]
   },
   {
     title: "World Politics",
@@ -545,7 +558,8 @@ const journals = [
     issueUrl: "https://www.cambridge.org/core/journals/world-politics/latest-issue",
     level: "Top",
     tags: ["比较政治", "国际关系", "制度"],
-    description: "比较政治、国际关系和政治发展研究的重要期刊。"
+    description: "比较政治、国际关系和政治发展研究的重要期刊。 Publisher: Cambridge University Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/374c6617-9c38-4308-930e-a212e71ab143-01d726d8f1/recently-added/1" }]
   },
   {
     title: "Comparative Political Studies",
@@ -554,7 +568,8 @@ const journals = [
     issueUrl: "https://journals.sagepub.com/toc/cps/current",
     level: "Leading",
     tags: ["比较政治", "制度", "民主", "治理"],
-    description: "比较政治学核心期刊，适合跨国制度、治理和政治行为研究。"
+    description: "比较政治学核心期刊，适合跨国制度、治理和政治行为研究。 Publisher: SAGE Publications.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/536d75e8-623b-44d8-94f3-ce79a3c83833-01d726d947/recently-added/1" }]
   },
   {
     title: "International Security",
@@ -563,7 +578,8 @@ const journals = [
     issueUrl: "https://direct.mit.edu/isec/issue",
     level: "Leading",
     tags: ["安全研究", "战略", "国际关系"],
-    description: "安全研究、战略研究和国际冲突研究核心期刊。"
+    description: "安全研究、战略研究和国际冲突研究核心期刊。 Publisher: MIT Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/78117592-8d5c-4259-9355-95b09b765fed-01d726d99e/recently-added/1" }]
   },
   {
     title: "Governance",
@@ -572,7 +588,8 @@ const journals = [
     issueUrl: "https://onlinelibrary.wiley.com/toc/14680491/current",
     level: "Leading",
     tags: ["治理", "公共政策", "制度"],
-    description: "治理、公共管理、制度和政策过程研究。"
+    description: "治理、公共管理、制度和政策过程研究。 Publisher: Wiley.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/d749f996-68e6-4065-bf3e-6d042dee37c3-01d726da9e/recently-added/1" }]
   },
   {
     title: "American Sociological Review",
@@ -581,7 +598,8 @@ const journals = [
     issueUrl: "https://journals.sagepub.com/toc/asr/current",
     level: "Top",
     tags: ["社会学", "不平等", "组织", "方法"],
-    description: "社会学综合顶刊，适合理论和严谨实证研究。"
+    description: "社会学综合顶刊，适合理论和严谨实证研究。 Publisher: SAGE Publications.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/7996872c-fc43-4c36-ab39-c314869f3f53-01d726dae1/recently-added/1" }]
   },
   {
     title: "American Journal of Sociology",
@@ -590,7 +608,8 @@ const journals = [
     issueUrl: "https://www.journals.uchicago.edu/toc/ajs/current",
     level: "Top",
     tags: ["社会学", "历史社会学", "组织"],
-    description: "社会学顶刊，理论、历史和经验研究兼具。"
+    description: "社会学顶刊，理论、历史和经验研究兼具。 Publisher: University of Chicago Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/291e8b70-df0e-4dcf-aa4b-8ee63dfcb5e7-01d726db29/recently-added/1" }]
   },
   {
     title: "Current Anthropology",
@@ -599,7 +618,8 @@ const journals = [
     issueUrl: "https://www.journals.uchicago.edu/toc/ca/current",
     level: "Leading",
     tags: ["人类学", "民族志", "田野调查"],
-    description: "人类学综合期刊，适合民族志、方法和理论议题。"
+    description: "人类学综合期刊，适合民族志、方法和理论议题。 Publisher: University of Chicago Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/5cd1cc72-1729-4352-baba-61051f326550-01d726db70/recently-added/1" }]
   },
   {
     title: "American Anthropologist",
@@ -608,7 +628,8 @@ const journals = [
     issueUrl: "https://anthrosource.onlinelibrary.wiley.com/toc/15481433/current",
     level: "Leading",
     tags: ["人类学", "民族志", "文化"],
-    description: "美国人类学会旗舰期刊。"
+    description: "美国人类学会旗舰期刊。 Publisher: Wiley (on behalf of the American Anthropological Association).",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/b4eae0a5-fec2-41c7-b2c4-cccd8abc912f-01d726dbaa/recently-added/1" }]
   },
   {
     title: "Global Environmental Change",
@@ -617,7 +638,8 @@ const journals = [
     issueUrl: "https://www.sciencedirect.com/journal/global-environmental-change/issues",
     level: "Leading",
     tags: ["环境", "气候", "治理", "韧性"],
-    description: "全球环境变化、气候治理和社会经济影响研究。"
+    description: "全球环境变化、气候治理和社会经济影响研究。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/f624b3cd-35b2-4ea3-b79d-11af9828dd8b-01d726efd6/recently-added/1" }]
   },
   {
     title: "Energy Economics",
@@ -626,7 +648,8 @@ const journals = [
     issueUrl: "https://www.sciencedirect.com/journal/energy-economics/issues",
     level: "Leading",
     tags: ["能源", "碳排放", "经济学", "政策"],
-    description: "能源经济、碳排放、能源政策和市场研究。"
+    description: "能源经济、碳排放、能源政策和市场研究。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/ad8ba3fa-1e65-4ec6-a3c1-b203f6252a65-01d726ebcb/recently-added/1" }]
   },
   {
     title: "Ecological Economics",
@@ -635,7 +658,8 @@ const journals = [
     issueUrl: "https://www.sciencedirect.com/journal/ecological-economics/issues",
     level: "Leading",
     tags: ["生态经济", "可持续", "环境政策"],
-    description: "生态经济学、可持续发展和环境治理期刊。"
+    description: "生态经济学、可持续发展和环境治理期刊。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/abd74341-6764-48b5-8e30-ed5ee0e4d98b-01d726ec40/recently-added/1" }]
   },
   {
     title: "Journal of Cleaner Production",
@@ -644,7 +668,8 @@ const journals = [
     issueUrl: "https://www.sciencedirect.com/journal/journal-of-cleaner-production/issues",
     level: "Leading",
     tags: ["绿色创新", "低碳", "企业", "产业"],
-    description: "绿色生产、低碳转型和企业环境管理常用期刊。"
+    description: "绿色生产、低碳转型和企业环境管理常用期刊。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/c68ac699-4fbd-4f5a-8f83-85dc0a13a59e-01d726ec6e/recently-added/1" }]
   },
   {
     title: "Research Policy",
@@ -653,7 +678,8 @@ const journals = [
     issueUrl: "https://www.sciencedirect.com/journal/research-policy/issues",
     level: "Leading",
     tags: ["创新", "技术", "政策", "专利"],
-    description: "创新研究、科技政策和产业技术变迁核心期刊。"
+    description: "创新研究、科技政策和产业技术变迁核心期刊。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/b020ec21-60dd-4928-814f-23b1184a20ee-01d726ecce/recently-added/1" }]
   },
   {
     title: "Technological Forecasting and Social Change",
@@ -662,7 +688,8 @@ const journals = [
     issueUrl: "https://www.sciencedirect.com/journal/technological-forecasting-and-social-change/issues",
     level: "Field",
     tags: ["技术变迁", "数字化", "创新"],
-    description: "技术预测、社会变迁、数字化和创新扩散研究。"
+    description: "技术预测、社会变迁、数字化和创新扩散研究。 Publisher: Elsevier.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/bcd06883-d070-4df0-a29a-7880a6206339-01d726ed06/recently-added/1" }]
   },
   {
     title: "NBER Working Papers",
@@ -857,7 +884,8 @@ const journals = [
     issueUrl: "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/latest-issue",
     level: "Leading",
     tags: ["东南亚", "区域研究", "历史", "政治", "社会", "人类学"],
-    description: "东南亚研究经典英文期刊，覆盖东南亚历史、人类学、政治、社会与区域研究。"
+    description: "东南亚研究经典英文期刊，覆盖东南亚历史、人类学、政治、社会与区域研究。 Publisher: Cambridge University Press.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/8f9819f2-ebe3-40b0-8313-c96ad661df07-01d726ed76/recently-added/1" }]
   },
   {
     title: "Contemporary Southeast Asia",
@@ -866,7 +894,8 @@ const journals = [
     issueUrl: "https://bookshop.iseas.edu.sg/search?series=CS",
     level: "SSCI / Q1",
     tags: ["东南亚", "国际关系", "安全", "政治经济", "ASEAN", "区域架构"],
-    description: "ISEAS 旗舰期刊，聚焦东南亚国内政治、区域架构、安全、战略与国际关系。"
+    description: "ISEAS 旗舰期刊，聚焦东南亚国内政治、区域架构、安全、战略与国际关系。 Publisher: ISEAS – Yusof Ishak Institute.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/ec793c4a-b8ce-486b-9d67-f40dc2d6f3e3-01d726edaf/recently-added/1" }]
   },
   {
     title: "Journal of Current Southeast Asian Affairs",
@@ -875,7 +904,8 @@ const journals = [
     issueUrl: "https://journals.sagepub.com/toc/saa/current",
     level: "Open Access",
     tags: ["东南亚", "政治", "国际关系", "社会", "开放获取"],
-    description: "开放获取期刊，关注东南亚当前政治发展、国际关系、社会经济与法律议题。"
+    description: "开放获取期刊，关注东南亚当前政治发展、国际关系、社会经济与法律议题。 Publisher: SAGE Publications.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/5ce7a9c7-44f6-40a7-beab-1b4a9793d412-01d726edeb/recently-added/1" }]
   },
   {
     title: "Southeast Asian Studies",
@@ -884,7 +914,8 @@ const journals = [
     issueUrl: "https://englishkyoto-seas.org/volumes_/",
     level: "Field",
     tags: ["东南亚", "区域研究", "跨学科", "京都大学", "开放获取"],
-    description: "京都大学东南亚地域研究所英文期刊，强调跨学科、经验研究和区域研究。"
+    description: "京都大学东南亚地域研究所英文期刊，强调跨学科、经验研究和区域研究。 Publisher: Center for Southeast Asian Studies, Kyoto University.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/14244aa7-26ef-4e80-a9b7-cdf2cfea354c-01d726ee2b/recently-added/1" }]
   },
   {
     title: "美国研究",
@@ -966,6 +997,170 @@ const journals = [
     cnkiCode: "MSYA",
     tags: ["民俗", "人类学", "非遗", "民间文学", "中文", "知网"],
     description: "民俗学、民间文学、非遗和礼俗社会研究重要期刊；点击进入知网该刊详情页。"
+  },
+  {
+    title: "Elsevier Handbooks in Economics / 经济学手册",
+    category: "检索入口与工作论文",
+    url: "https://www.elsevier.com/books-and-journals/book-series/handbooks-in-economics",
+    level: "专题综述 / 图书系列",
+    aliases: ["Handbook of Economics", "Elsevier Handbook 系列", "经济学手册"],
+    tags: ["英文", "经济学", "研究指南", "文献综述", "专题综述"],
+    description: "Elsevier 经济学手册系列目录，按经济学专题查找系统性综述与领域研究脉络；部分章节需要机构订阅。"
+  },
+  {
+    title: "百度学术",
+    category: "检索入口与工作论文",
+    url: "https://xueshu.baidu.com/",
+    level: "中文学术搜索",
+    aliases: ["Baidu Scholar"],
+    tags: ["中文", "学术检索", "论文", "引文", "作者"],
+    description: "中文学术文献搜索入口，可发现论文、作者和引用信息；全文能否访问取决于来源网站或机构权限。"
+  },
+  {
+    title: "MPRA / Munich Personal RePEc Archive",
+    category: "检索入口与工作论文",
+    url: "https://mpra.ub.uni-muenchen.de/",
+    level: "开放工作论文库",
+    aliases: ["慕尼黑个人 RePEc 文库", "MPRA Papers"],
+    tags: ["英文", "经济学", "工作论文", "预印本", "开放获取", "RePEc"],
+    description: "慕尼黑大学托管的经济学工作论文与研究文稿存档，并接入 RePEc；提交政策可能调整，阅读现有记录可直接检索。"
+  },
+  {
+    title: "EconPapers / RePEc",
+    category: "检索入口与工作论文",
+    url: "https://econpapers.repec.org/",
+    level: "经济学文献索引 / 免费检索",
+    aliases: ["经济学论文库", "RePEc EconPapers"],
+    tags: ["英文", "经济学", "工作论文", "期刊文章", "JEL", "RePEc"],
+    description: "按主题、作者和 JEL 分类检索经济学工作论文与期刊文章的目录服务；全文由原发布机构提供，访问条件各异。"
+  },
+  {
+    title: "JSTOR",
+    category: "检索入口与工作论文",
+    url: "https://www.jstor.org/",
+    level: "学术期刊与图书数据库",
+    aliases: ["JSTOR Economics", "Journal Storage"],
+    tags: ["英文", "经济学", "期刊文章", "历史文献", "图书", "机构订阅"],
+    description: "跨学科学术期刊、图书和原始资料平台，覆盖经济学及相关社会科学；全文访问范围取决于机构订阅和开放政策。"
+  },
+  {
+    title: "经管之家（人大经济论坛）",
+    category: "研究工具与软件社区",
+    url: "https://bbs.pinggu.org/",
+    level: "中文经管社区",
+    aliases: ["人大经济论坛", "经管之家论坛", "Pinggu"],
+    tags: ["中文", "经济学", "管理学", "研究讨论", "计量", "数据"],
+    description: "经管学科交流社区，可查找经济学与管理学讨论、研究工具经验和资料线索；资料使用前应核对原始出处与授权。"
+  },
+  {
+    title: "Stack Overflow：R 标签",
+    category: "研究工具与软件社区",
+    url: "https://stackoverflow.com/questions/tagged/r",
+    level: "编程问答社区",
+    aliases: ["Stack Overflow R", "R语言问答"],
+    tags: ["英文", "R", "编程", "统计", "数据分析", "问答"],
+    description: "Stack Overflow 上 R 语言相关问题与解答，适合搜索可复现的编程报错和数据分析实现。"
+  },
+  {
+    title: "Statalist / Stata 论坛",
+    category: "研究工具与软件社区",
+    url: "https://www.statalist.org/forums/",
+    level: "Stata 用户社区",
+    aliases: ["StataList", "Stata Forum"],
+    tags: ["英文", "Stata", "计量经济学", "统计", "编程", "问答"],
+    description: "Stata 用户讨论社区，可搜索 Stata 命令、计量方法、数据处理和程序问题。"
+  },
+  {
+    title: "MATLAB Answers / MATLAB 问答",
+    category: "研究工具与软件社区",
+    url: "https://www.mathworks.com/matlabcentral/answers/",
+    level: "MathWorks 官方社区",
+    aliases: ["MATLAB Central Answers", "Matlab 官方论坛"],
+    tags: ["英文", "MATLAB", "数值计算", "优化", "统计", "编程"],
+    description: "MathWorks 官方问答社区，覆盖 MATLAB、Simulink、统计、优化和数值计算问题。"
+  },
+  {
+    title: "爱 MATLAB 论坛",
+    category: "研究工具与软件社区",
+    url: "https://www.ilovematlab.cn/",
+    level: "中文 MATLAB 社区",
+    aliases: ["I Love MATLAB", "Matlab中文论坛"],
+    tags: ["中文", "MATLAB", "数值计算", "统计", "编程", "问答"],
+    description: "中文 MATLAB 用户交流社区，可查找软件使用、数值方法和代码讨论。"
+  },
+  {
+    title: "Dynare Forum",
+    category: "研究工具与软件社区",
+    url: "https://forum.dynare.org/",
+    level: "宏观模型软件社区",
+    aliases: ["Dynare 论坛", "Dynare 用户论坛"],
+    tags: ["英文", "Dynare", "宏观经济学", "DSGE", "MATLAB", "Octave"],
+    description: "Dynare 官方用户论坛，讨论 DSGE 与宏观模型的模型设定、求解、模拟和软件问题。"
+  },
+  {
+    title: "金融研究",
+    category: "经济学与金融",
+    url: cnkiJournalPage("JRYJ"),
+    level: "中文金融学期刊",
+    aliases: ["中国金融学会《金融研究》", "JRYJ"],
+    tags: ["中文", "金融", "货币", "银行", "资本市场", "知网"],
+    description: "金融学综合期刊，可从知网该刊详情页浏览论文与刊期。"
+  },
+  {
+    title: "经济学动态",
+    category: "经济学综合",
+    url: cnkiJournalPage("JJXD"),
+    level: "中文经济学期刊",
+    aliases: ["Economic Perspectives", "JJXD"],
+    tags: ["中文", "经济学", "理论", "政策", "文献综述", "知网"],
+    description: "经济学综合与理论评论期刊，可从知网该刊详情页浏览论文与刊期。"
+  },
+  {
+    title: "Journal of Economic Growth",
+    category: "经济学综合",
+    url: "https://link.springer.com/journal/10887",
+    level: "英文经济学期刊",
+    aliases: ["JEG", "经济增长期刊"],
+    tags: ["英文", "经济增长", "发展经济学", "宏观经济学"],
+    description: "Springer 经济增长研究期刊主页，可查看最新卷期、文章与期刊信息。 Publisher: Springer Nature.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/6e244d06-362b-4e8d-8f91-2c984682a5fe-01d726ee7c/recently-added/1" }]
+  },
+  {
+    title: "Journal of Economic Literature",
+    category: "经济学综合",
+    url: "https://www.aeaweb.org/journals/jel/issues",
+    level: "英文经济学综述期刊",
+    aliases: ["JEL", "经济学文献杂志"],
+    tags: ["英文", "经济学", "文献综述", "书评", "研究指南", "AEA"],
+    description: "美国经济学会的经济学综述期刊，刊发专题文献评述、书评和研究指南；链接直达刊期列表。 Publisher: American Economic Association.",
+    actions: [{ label: "WoS 检索", url: "https://webofscience.clarivate.cn/wos/woscc/summary/5d205e68-8a05-4810-a895-dc1f6abf2a8a-01d726eeb9/recently-added/1" }]
+  },
+  {
+    title: "中国大学 MOOC",
+    category: "学习平台",
+    url: "https://www.icourse163.org/",
+    level: "中文在线课程平台",
+    aliases: ["爱课程", "中国大学慕课", "iCourse163"],
+    tags: ["中文", "在线课程", "经济学", "统计", "计量", "方法学习"],
+    description: "高校在线课程平台，可检索经济学、统计学与研究方法课程；课程开放范围和学习要求由开课方决定。"
+  },
+  {
+    title: "Coursera",
+    category: "学习平台",
+    url: "https://www.coursera.org/",
+    level: "国际在线课程平台",
+    aliases: ["Coursera Courses"],
+    tags: ["英文", "在线课程", "经济学", "统计", "数据科学", "研究方法"],
+    description: "国际在线课程平台，可检索经济学、统计、数据分析和研究方法课程；课程内容及证书政策以平台页面为准。"
+  },
+  {
+    title: "网易云课堂",
+    category: "学习平台",
+    url: "https://study.163.com/",
+    level: "中文在线学习平台",
+    aliases: ["NetEase Cloud Classroom"],
+    tags: ["中文", "在线课程", "数据分析", "编程", "统计"],
+    description: "网易在线学习平台，可检索数据分析、编程及相关课程；具体课程的可用状态以平台为准。"
   }
 ];
 
@@ -1255,6 +1450,62 @@ const dataSources = [
     indicators: [
       { name: "上市公司财务与治理", code: "CSMAR firm-year", tags: ["企业", "上市公司"] },
       { name: "绿色专利、ESG、年报文本", code: "CSMAR extensions", tags: ["ESG", "创新", "绿色创新"] }
+    ]
+  },
+  {
+    title: "RESSET / 锐思数据",
+    category: "企业与金融",
+    url: "https://db.resset.com/",
+    access: "机构订阅 / 部分高校提供试用或校外认证",
+    aliases: ["锐思金融研究数据库", "锐思数据库", "RESSET/DB"],
+    coverage: "中国金融、上市公司、宏观经济、行业和区域统计等研究数据；具体产品模块取决于机构订阅。",
+    tags: ["中国", "经济学", "金融", "上市公司", "宏观", "面板数据"],
+    priority: 7,
+    indicators: [
+      { name: "金融与上市公司研究数据", code: "RESSET financial databases", tags: ["金融", "上市公司"] },
+      { name: "宏观、行业与区域数据", code: "RESSET macro and industry", tags: ["宏观", "行业", "区域"] }
+    ]
+  },
+  {
+    title: "WRDS / Wharton Research Data Services",
+    category: "企业与金融",
+    url: "https://wrds-www.wharton.upenn.edu/",
+    access: "通常需所属机构订阅与账号",
+    aliases: ["Wharton Research Data Services", "沃顿研究数据服务"],
+    coverage: "经由统一接口访问金融、会计、银行、经济、ESG 等研究数据库，并支持网页查询及 R、Python、Stata 等工作流。",
+    tags: ["英文", "金融", "经济学", "企业", "会计", "股票", "微观数据"],
+    priority: 8,
+    indicators: [
+      { name: "金融、企业与市场数据库", code: "WRDS hosted datasets", tags: ["金融", "企业", "股票"] },
+      { name: "研究数据查询与程序接口", code: "WRDS query and cloud", tags: ["R", "Python", "Stata", "SAS"] }
+    ]
+  },
+  {
+    title: "FRED / Federal Reserve Economic Data",
+    category: "国家宏观",
+    url: "https://fred.stlouisfed.org/",
+    access: "免费",
+    aliases: ["圣路易斯联储经济数据库", "Federal Reserve Economic Data"],
+    coverage: "美国及国际宏观、金融和地区经济时间序列，可按发布机构、主题、频率与发布日期检索。",
+    tags: ["英文", "美国", "宏观", "金融", "时间序列", "就业", "通胀"],
+    priority: 9,
+    indicators: [
+      { name: "宏观与金融时间序列", code: "FRED series", tags: ["宏观", "金融", "时间序列"] },
+      { name: "地区经济数据", code: "FRED regional data", tags: ["地区", "就业", "收入"] }
+    ]
+  },
+  {
+    title: "Bureau van Dijk / Moody’s Orbis",
+    category: "企业与金融",
+    url: "https://www.bvdinfo.com/en-gb/",
+    access: "机构订阅",
+    aliases: ["BvD", "Bureau van Dijk", "Orbis", "BankFocus", "Osiris", "Zephyr"],
+    coverage: "企业与金融机构信息数据库品牌，相关产品覆盖企业财务、银行、所有权和并购等；产品入口及权限以订阅机构为准。",
+    tags: ["英文", "企业", "金融机构", "银行", "并购", "国际比较", "微观数据"],
+    priority: 6,
+    indicators: [
+      { name: "跨国企业与所有权信息", code: "Orbis", tags: ["企业", "所有权", "国际比较"] },
+      { name: "银行与并购信息", code: "BankFocus / Zephyr", tags: ["银行", "并购"] }
     ]
   },
   {
@@ -3844,5 +4095,876 @@ const aiSources = [
 ];
 
 
-  return { journals, dataSources, thinkTanks, newsSources, governmentSites, aiSources, CNKI_ADVANCED_SEARCH };
+  const CNKI_SCHOLAR_URLS = {
+    "林毅夫": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-6C-Hf9CG0-cMl2HpnpByxLAPnlZ-EdpJ7Zd-JpVwyDOm5Zh-gWynmhZnLf39cw-ChPfsiMz6dYDhbGPMWUPcwRn12bJV7dsqJ7xz2f4opwLRyIqtAiqYaYOXmi-E-TmV4PyPCsPtaaduaarsEUYGQ2",
+    "姚洋": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-7AUBz89ufX3ZbBoVQrG6MjmR8RX2xgZs4rgda6oUjr_AixUv-dWH0kWgdMXIlXyHQP8LSDZ9uh7lJg3bTeeoLDILvYYv9lhK_FpORhXu7S9_bWdStlPG9qX8BZbx6HPkq0rWrJ-d75Fg==",
+    "黄益平": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-5F-JyVFm2r0sVfi6i6-tdzHLtIS0J_o2IHrDFF1mfZHzOXNub8UOtQLxy4-CLpbKApnt5m23gj9RqqaWHlt64MsGbpw16v6otfQQ5O_j6fwQ0eyfyTws-KLevf9730aTnxS4JClC6goilJkazJs5Ra",
+    "周其仁": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-4KFnX7kAAzVyRtMvRRA8mriS-Ql1j7y5gzJGgvUHBaXgP-cJSt36oCDFb80NP5RzoNT9AckV-zt1cPkc8qDkkR8SM5Lnj9Cfp8kePqJ14zScUd26OGzXzVriOGGIvVVtoOlq2Wx69V-m5226041DJI",
+    "蔡昉": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-6mtQ3ukWSEgdKu6q_31EL1FhDBoob7ikKrpw_KIv7soaG5t43ash8ueoZrMRrlFYnl-Kxi8gKM-42ArdnP3sGEuWokSJNNd-d-x7LIZdtITQpKAlqbdZvKxKDF3te--EFheplZdPHpYA==",
+    "张维迎": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-57nK4t3vayF4zlh1nTaJcVNYd5DGwN_5pJ1aEjmYEI6QJYT94g0Str1zucjVGD4nL6_3EPlIQsCz37TW4U01IkvRsCI5vKgg4psj1BrabGNhSGS1WatD2AQBaTrlnTFNh_HjO085i9Nne2skKYKIlf",
+    "白重恩": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-5jE2Mvq2eZ0_nG1swUe0ttJdYH7dZXA2yPyp__GAFXOZLDSGUP3jYY7Q-WFG6BtpqzkUONn3gtNS2VACLhGXCw0Y068B69AZMdpUMhzQj2P-_rAvyQAQjx1fGZ5wy7GvgFWIH5sbjEm1smtnwscPlN",
+    "陆铭": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-5Dc21Wz7ZPn-0HMqdThZC0lduUl-e39mZ6aSFeSeF4DPg0n7xoODSdfE2HuhRAElLTSz86udpd8ggItvzF4nw5et4LCK3hTpTQ-jRq1ktTjP1azPe3IG9sLocy8wSFM_1soGqcnqcg9g==",
+    "陈斌开": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-5Y3mtvf8ONJm48eOaqqaT5UNtyo9VESQ4D8U287pm3sO_rQRGcK63oV8YuvNNwS4R4ioECy9FFEKSPpIEgwoBijQlLigT7RpQDK03oxXqoRaGpixOK21xolpsBTo52EEeMcV1hUXlDyFzT_Awzanzy",
+    "周黎安": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-6xdLVR3yxr5MF3v0ZiwuHpCK9bw7p5DjLC1HD-mddpv3oUwz3AlhUwCaVHi1dCBsW0_dWeXV1M-l3jkw_ef7yhPXJsbOK-b8pw_tIb7etlhOLNiYq9A9PGZtZPDYzygkbWbrEdWLzRQ3PISNVFhBEX",
+    "王缉思": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-6xGbPPekOCg2vnlpK1PGibyHZvp2Uf-Ci_6ITnqwNiza34uhRvgqYkSQWUFeIX31-Cg1yrN_x8nu99-1xLpUqtubAsQ2KNreyGQ7oBSgglf5-cUlRzuPc2aMog0SUfHk4OVLphhiqkel2u0fEpdDeA",
+    "秦亚青": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-7qEHtQCsTet38o4ULsETPKG6SST-VNi9evn43zAhhpnDMlusNGrWZvngTj4kvOIfGVDuqCY2H5C-FtFH3fkOZdGIzdJJqkcX3fMR1naYVgfLWi-FP36zxOjnhnDHxMwX04hN21w659gI-IAM7zUQmK",
+    "阎学通": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-7vPXchl4vkzAzXSYZRFecgoOlglsPsHV9e6M8Ja8Pqv07Uuotyj-FHr8WhpjDLHdFEvYn-h3aTB8UCDi6uMPjOMU7qJlhkqKvFGqpsVatnjpgXS2MBmfVr3KGqRyv1tyqT0JsAIjIWycsSiE8xVvxH",
+    "郑永年": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-6h8jkZcmI5UU1RksEWNkvwbNvMestGrZnr222MveioXeTG3fIFFonYUfmPrYWyG05I6wXb-ELhDLrC9zhehcSeG6KpQFIeC9002zUs4Q1BRoUpBShlnwF6hIHRVgk_HEcgCgGp-t8qUu2twjWrDwUt",
+    "金灿荣": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-4Hme93-AauMPSdUledZ9InNArKBmza1cPTxaG04st9wpxTXUwIsIQPHqC5TRGuNsKsvNM8VjmCR3ODk5Bnk-Y7zn23MHYGAXqAAJQov6gdvBuKjYQSY5Y_Tgl6wVtmL7mKNq6yWjLMLTw6-M5_0cJ8",
+    "孙成昊": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-44lEj_pi83ufbsC_03EofEf9ufxzgK3Ty9JvQ5OC3tgkjlFUtLmszygbc5oQ9yCITpKq3sf-Xj9bqinecl5HCAuQDRRQjH0bkLp2PGNgu_uFVOU1Rc3pR-tRp7e5A7JeerAE37MWVz3poGSNycTfOr",
+    "唐晓阳": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-4SPqg-aESyE8XGGkfBfjLtXELUZFwxfd638i1mzxIuTWLUbTgkXUJUiFFH7Dd4-v_4m6X-K2f6gJN_jSdBYENu7FF0E86yrF-mJ6f2dYjKllCO8lSXjGRhqdvAq3FM_19GTF5zYnwxflA0NMAI9xWk",
+    "张蕴岭": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-7rh2mIjy7FzQgzyWxm6orgsrayNCWYL4ioqo65sHhzJ3wNnyU7Id6fXvfZy6eH4GbN67SOFQCUWSQz7qEQfl8uCn3wTdLetCh4xOGdo80C8EzSd9KXEGj0kggvjsdQvAi9WFWdSG6OeeSfMLXGD_Er",
+    "时殷弘": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-7C4G2COVgURMkdpnUr3Rbrs-WShE9tD73GWZ82EqU0IuKM_0qibizfVLciPyHYNeyb_AVeAWwaD07hcAW1QSBJlulm5knmhP7F6YlFa75OHjEQtQuIBM9LOt3WSEJKI76I1BYzXZ_tXjjQVCqgtEUS",
+    "达巍": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-7NMAPmBxTH4NCJVssLsAM5WoXoue6htjYOJqWk3dJDyE4edUmxOJovxZHmhtiB2Vg-8ON5PvKDXbUgNvpxBQWgJstriXJYDnKwA2IqDPBSFKKYv1fBEs1VxSVfSUhCezP5tf7eRsR3Wg==",
+    "翟崑": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-5Of_rJKyuLUJlziLEVhJJZF2sOF8CQJlD6g7airV9Fd-TXi17RLKisxb-hV2KVtArbO72ZRh-BDM1K6X-Ct7UNo0OHlPXfXInnF69lnWcRtY9cCA3dVcfi92BUDS0wBPJQgm8MoFkfJQ==",
+    "庄国土": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-6yqhI0QghEs8tPwoC4d5uRf_ceRkXGoCARkocuT2xvtpKYOd5qYJQWNS5Lt9zZp3dQgvlrp2VxyqkWEkSS92VU0Y4Ea0xVltCJZPajm0begzao9Ka6M5kSFcCWDbIhvBMS3iBIvne4fwqYaflpljDW",
+    "古小松": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-6Z6kPwyn3jidb_-GJRP6NSvsZ5NUOH_uw0q-Z5zhMEu4n82UcoIQ4IGWTvrPPCkvBu1W4oRNVybyXDo2a-JTigEZVPKqFHKUda7ZttYSXds-m02eM7pyCCC0QxPbxxw4xI8KwBFlLLcP1pzuWZhzuP",
+    "杜兰": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-5Lx-hpDo3Ddaj8UV5n8PTiwjowt8_cB9OBVMH_ne2JfHyK5u6GIlEv8-MsRDych5plBUGH35Y_tDYNF_YNtLNkHTZl_D5Zt3InbKLJt7pDmy_wtQXVJDIJ_YSs9IK6-1b7sKTmxU3Yag==",
+    "李晨阳": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-4tLEN2nrkS6q_XGHvj_-wBV705CeHnoRI0ssGGLBChW0ZCHzc_auSG2F9N7yGGtLEC2MFL5tO6h039PrbJx0YWk-JsgI8EOe0n67N60YcBftEBU1DvPrrwpH0WoANDQMfjxRo5bXgnFC-Ms_vO_Fwq",
+    "曹云华": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-5b47_owkj_8OJwWret34DncRwhxDxvi-i8-z3uCGnBlfwswwBVuubYK5usgi2YTkxsbssipk_0Wmzz3vixC9SD02XoFfr_q6NE463gAx4UDq1yQ0ZX1qwdYtWgZsYQE6xWPOm8qgNathbDRXGYXJbq",
+    "周雪光": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-5kosR1zJsFidkDpjKq7tZBdm2yIcYylOdnOumXrzIwSH3rydh813G2T3HxgV9S3xQz0VsCPwbfuM1He6URY198c-DlQQ0MXkzBwZOLyYC_doS8tPo3DC4_hTUApZSbmYUSvu0nedmmt-mB85rgQ9hM",
+    "薛澜": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-4oT7I1v1YahaH2oIfrI-P9CjFyeYcJSftZgMs3F9nKwG037zLOvl-93pi5ByX5kpyhtOuKC9lhoELOvHyicd8NLKSFvq4AWUytYJ-525PRWG3DljAmx7DnlroasRFjLOa_vo_zgqY-Lw==",
+    "俞可平": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-6yOAJeT5XnMkct8dtiXjcFyKPZYTG6emk2y2JvVkOX03R4B_pyggoDxtcFxskD5KxWZ4bcuYEBNPn_K6CIrkJ6IWW9--B8kUnTWskG-hbL99TcUBKt1hKgLP-FUZhODZ5Aaugt-7lqTv6W305jeTm2",
+    "周志华": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-4TyUzyvQ4MjkFb3dswBA1sfzF_OWrkY_QWJXbPr8CJqyjc-mORXyzhE3ZiIqqv4926MJYDRPlUP9T9hbr1AjQZ3Lqmap8eM8NJzM5YTjUa-EgeMInP_8uAjJE__F8RgBWuok9cNXXnozAVtD2hGRxC",
+    "谭铁牛": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-6fh7aflBVUfhpDE-4FXqKain877ejDViciRvKVfp0pY9usReAF77nMX01ZBpwaEBYYMbWBTdPz4MXXef78LluXwRb5qxbbwUJDmwmfDFsnFepkXfMAVQVJo3ZKyv-_CrFcH5u2jfLSH8_bHcI8b0ps",
+    "刘知远": "https://kns.cnki.net/kcms2/author/detail?v=V7R2jvplk-70UOWwLgJ4xI3omTnE3sMnB0tiRfGQ2h7N91ddiwJe0nhoQrv4lwNsj8g9ziPHaM9XMXrAkjv6ChAwlUID03Pi95rMyrVrro5YlcibWf0WrRW_nA4kFXNVnt_Jab1tZr6nBWAWMadfdmaPwMqdJhrd"
+  };
+
+  const cnkiAuthorUrl = (author) => {
+    if (!CNKI_SCHOLAR_URLS[author]) {
+      throw new Error(`Missing CNKI Author Node URL for ${author}`);
+    }
+    return CNKI_SCHOLAR_URLS[author];
+  };
+
+  const scholarProfileUrl = (profileId) =>
+    "https://scholar.google.com/citations?hl=zh-CN&user=" +
+    encodeURIComponent(profileId) +
+    "&view_op=list_works&sortby=pubdate";
+
+  const scholars = [
+    {
+      title: "David Card / 大卫·卡德",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("lqmGJIkAAAAJ"),
+      linkText: "谷歌",
+      level: "劳动经济学 / 应用微观",
+      aliases: ["David E. Card", "大卫·卡德"],
+      tags: ["劳动经济学", "移民", "教育", "工资"],
+      description: "劳动经济学与应用微观研究，常见主题包括移民、教育回报、工资与劳动力市场。"
+    },
+    {
+      title: "Claudia Goldin / 克劳迪娅·戈尔丁",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("XK_7TgUAAAAJ"),
+      linkText: "谷歌",
+      level: "劳动经济学 / 经济史",
+      aliases: ["克劳迪娅·戈尔丁"],
+      tags: ["劳动经济学", "性别", "家庭", "经济史"],
+      description: "研究女性劳动、性别差异、家庭与劳动力市场，也以经济史研究著称。"
+    },
+    {
+      title: "Daron Acemoglu / 达龙·阿西莫格鲁",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("l9Or8EMAAAAJ"),
+      linkText: "谷歌",
+      level: "政治经济学 / 制度经济学",
+      aliases: ["达龙·阿西莫格鲁", "达隆·阿西莫格鲁"],
+      tags: ["制度", "政治经济学", "技术", "经济增长"],
+      description: "研究制度、政治经济学、经济增长、技术变迁与劳动市场。"
+    },
+    {
+      title: "Esther Duflo / 埃丝特·迪弗洛",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("yhDMl8AAAAAJ"),
+      linkText: "谷歌",
+      level: "发展经济学 / 实验方法",
+      aliases: ["埃丝特·迪弗洛", "艾丝特·迪弗洛"],
+      tags: ["发展经济学", "贫困", "随机实验", "公共政策"],
+      description: "发展经济学研究者，关注贫困、教育、健康与政策干预的实证评估。"
+    },
+    {
+      title: "Abhijit Banerjee / 阿比吉特·班纳吉",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("HLpqZooAAAAJ"),
+      linkText: "谷歌",
+      level: "发展经济学 / 减贫",
+      aliases: ["阿比吉特·班纳吉"],
+      tags: ["发展经济学", "贫困", "公共政策", "实验方法"],
+      description: "研究发展中国家的贫困、公共服务与减贫政策，常与随机评估研究相关。"
+    },
+    {
+      title: "James J. Heckman / 詹姆斯·赫克曼",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("7EelTwgAAAAJ"),
+      linkText: "谷歌",
+      level: "计量经济学 / 劳动经济学",
+      aliases: ["James Heckman", "詹姆斯·赫克曼"],
+      tags: ["计量经济学", "劳动", "教育", "因果推断"],
+      description: "研究计量经济学、劳动市场、教育与儿童早期发展，提出多种样本选择分析方法。"
+    },
+    {
+      title: "David Autor / 大卫·奥托",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("cp-8uaAAAAAJ"),
+      linkText: "谷歌",
+      level: "劳动经济学 / 技术与就业",
+      aliases: ["大卫·奥托"],
+      tags: ["劳动经济学", "自动化", "贸易", "工资"],
+      description: "研究自动化、人工智能、贸易冲击与就业结构变化。"
+    },
+    {
+      title: "Raj Chetty / 拉杰·切蒂",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("PhDDPiUAAAAJ"),
+      linkText: "谷歌",
+      level: "公共经济学 / 社会流动",
+      aliases: ["拉杰·切蒂"],
+      tags: ["社会流动", "公共经济学", "教育", "行政数据"],
+      description: "运用大规模行政数据研究社会流动、教育、机会平等与公共政策。"
+    },
+    {
+      title: "Dani Rodrik / 丹尼·罗德里克",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("Rm5HunIAAAAJ"),
+      linkText: "谷歌",
+      level: "国际经济学 / 政治经济学",
+      aliases: ["丹尼·罗德里克"],
+      tags: ["全球化", "产业政策", "发展", "政治经济学"],
+      description: "研究全球化、产业政策、经济发展与政治制度之间的关系。"
+    },
+    {
+      title: "Thomas Piketty / 托马·皮凯蒂",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("WfpK0LsAAAAJ"),
+      linkText: "谷歌",
+      level: "经济史 / 不平等研究",
+      aliases: ["托马·皮凯蒂", "托马斯·皮凯蒂"],
+      tags: ["不平等", "财富", "税收", "经济史"],
+      description: "研究收入与财富不平等、资本积累、税收和长期经济史。"
+    },
+    {
+      title: "Joseph E. Stiglitz / 约瑟夫·斯蒂格利茨",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("2AF4iHIAAAAJ"),
+      linkText: "谷歌",
+      level: "信息经济学 / 发展与公共政策",
+      aliases: ["Joseph Stiglitz", "约瑟夫·斯蒂格利茨", "斯蒂格利茨"],
+      tags: ["信息经济学", "不平等", "发展经济学", "公共政策", "全球化"],
+      description: "诺贝尔经济学奖得主，研究不对称信息、市场失灵、收入不平等、发展政策与全球治理。"
+    },
+    {
+      title: "Andrei Shleifer / 安德烈·施莱弗",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("BV8WIV8AAAAJ"),
+      linkText: "谷歌",
+      level: "制度经济学 / 法律与金融",
+      aliases: ["安德烈·施莱弗", "施莱弗"],
+      tags: ["制度经济学", "公司治理", "法律与金融", "行为金融", "政治经济学"],
+      description: "研究法律渊源、公司治理、制度比较、行为金融与政府规制。"
+    },
+    {
+      title: "Justin Yifu Lin / 林毅夫",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("CfZgIP0AAAAJ"),
+      linkText: "谷歌",
+      institution: "北京大学国家发展研究院",
+            actions: [{ label: "知网", url: cnkiAuthorUrl("林毅夫", "北京大学国家发展研究院") }],
+      level: "发展经济学 / 结构转型",
+      aliases: ["林毅夫", "Justin Yifu Lin"],
+      tags: ["发展经济学", "结构转型", "产业政策", "中国经济"],
+      description: "研究发展战略、结构转型、产业政策与中国经济。"
+    },
+    {
+      title: "Yao Yang / 姚洋",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("QnOsBfYAAAAJ"),
+      linkText: "谷歌",
+      institution: "上海财经大学滴水湖高级金融学院",
+            actions: [{ label: "知网", url: cnkiAuthorUrl("姚洋", "上海财经大学滴水湖高级金融学院") }],
+      level: "中国经济 / 制度与发展",
+      aliases: ["姚洋", "Yao Yang"],
+      tags: ["中国经济", "发展", "制度", "政治经济学"],
+      description: "中国经济学者，研究经济发展、制度变迁、收入分配与公共政策。"
+    },
+    {
+      title: "Huang Yiping / 黄益平",
+      category: "经济学与发展研究",
+      url: scholarProfileUrl("wuETCooAAAAJ"),
+      linkText: "谷歌",
+      institution: "北京大学国家发展研究院",
+            actions: [{ label: "知网", url: cnkiAuthorUrl("黄益平", "北京大学国家发展研究院") }],
+      level: "宏观经济学 / 金融与数字经济",
+      aliases: ["黄益平", "Huang Yiping"],
+      tags: ["宏观经济", "金融", "数字经济", "中国经济"],
+      description: "研究中国宏观经济、金融发展、数字金融与经济政策。"
+    },
+    {
+      title: "Zhou Qiren / 周其仁",
+      category: "经济学与发展研究",
+      url: cnkiAuthorUrl("周其仁", "北京大学国家发展研究院"),
+      linkText: "知网",
+      institution: "北京大学国家发展研究院",
+            level: "制度经济学 / 中国经济",
+      aliases: ["周其仁", "Zhou Qiren"],
+      tags: ["制度经济学", "产权", "市场化改革", "中国经济"],
+      description: "研究产权制度、企业理论与中国市场化改革，关注制度变迁和企业家精神。"
+    },
+    {
+      title: "Cai Fang / 蔡昉",
+      category: "经济学与发展研究",
+      url: cnkiAuthorUrl("蔡昉", "中国社会科学院人口与劳动经济研究所"),
+      linkText: "知网",
+      institution: "中国社会科学院人口与劳动经济研究所",
+            level: "劳动经济学 / 人口与发展",
+      aliases: ["蔡昉", "Cai Fang"],
+      tags: ["劳动经济学", "人口", "就业", "社会保障"],
+      description: "研究人口转型、劳动力市场、就业与社会保障。"
+    },
+    {
+      title: "Zhang Weiying / 张维迎",
+      category: "经济学与发展研究",
+      url: cnkiAuthorUrl("张维迎", "北京大学光华管理学院"),
+      linkText: "知网",
+      institution: "北京大学光华管理学院",
+            level: "制度经济学 / 企业理论",
+      aliases: ["张维迎", "Zhang Weiying"],
+      tags: ["制度经济学", "企业理论", "市场机制", "创新"],
+      description: "研究企业理论、市场机制、竞争与制度变迁。"
+    },
+    {
+      title: "Bai Chong'en / 白重恩",
+      category: "经济学与发展研究",
+      url: cnkiAuthorUrl("白重恩", "清华大学经济管理学院"),
+      linkText: "知网",
+      institution: "清华大学经济管理学院",
+            level: "宏观经济学 / 财政与金融",
+      aliases: ["白重恩", "Bai Chong'en", "Bai Chongen"],
+      tags: ["宏观经济", "财政", "金融", "产业组织"],
+      description: "研究宏观经济、财政金融、产业组织与中国经济政策。"
+    },
+    {
+      title: "Lu Ming / 陆铭",
+      category: "经济学与发展研究",
+      url: "https://itf.sjtu.edu.cn/itf/news/96427.html",
+      linkText: "简介",
+      institution: "上海交通大学安泰经济与管理学院",
+      actions: [{ label: "知网", url: cnkiAuthorUrl("陆铭", "上海交通大学安泰经济与管理学院") }],
+      level: "劳动经济学 / 城乡与区域发展",
+      aliases: ["陆铭", "Lu Ming"],
+      tags: ["劳动经济学", "区域发展", "城乡差距", "人口流动", "中国经济"],
+      description: "研究劳动市场、人口流动、城乡和区域发展及社会经济问题。"
+    },
+    {
+      title: "Chen Binkai / 陈斌开",
+      category: "经济学与发展研究",
+      url: "https://econ.cufe.edu.cn/info/1032/5944.htm",
+      linkText: "主页",
+      institution: "中央财经大学经济学院",
+      actions: [{ label: "知网", url: cnkiAuthorUrl("陈斌开", "中央财经大学经济学院") }],
+      level: "发展经济学 / 宏观与收入分配",
+      aliases: ["陈斌开", "Chen Binkai"],
+      tags: ["发展经济学", "经济增长", "收入分配", "人口", "中国经济"],
+      description: "研究中国经济增长、收入分配、人口与家庭经济，并关注发展政策。"
+    },
+    {
+      title: "Zhou Li-An / 周黎安",
+      category: "经济学与发展研究",
+      url: cnkiAuthorUrl("周黎安", "北京大学光华管理学院"),
+      linkText: "知网",
+      institution: "北京大学光华管理学院",
+      level: "政治经济学 / 地方政府治理",
+      aliases: ["周黎安", "Zhou Li-An", "Zhou Lian"],
+      tags: ["政治经济学", "官员激励", "晋升锦标赛", "地方治理", "中国经济"],
+      description: "研究中国地方政府治理、官员晋升激励、政商关系与经济转型。"
+    },
+    {
+      title: "John J. Mearsheimer / 约翰·米尔斯海默",
+      category: "国际关系与政治学",
+      url: scholarProfileUrl("nHE2XZEAAAAJ"),
+      linkText: "谷歌",
+      level: "国际关系理论 / 安全研究",
+      aliases: ["John Mearsheimer", "约翰·米尔斯海默"],
+      tags: ["国际关系", "现实主义", "大国竞争", "安全"],
+      description: "国际关系理论与安全研究学者，代表性议题包括现实主义、大国政治与国际秩序。"
+    },
+    {
+      title: "Stephen M. Walt / 斯蒂芬·沃尔特",
+      category: "国际关系与政治学",
+      url: scholarProfileUrl("goOrwYQAAAAJ"),
+      linkText: "谷歌",
+      level: "国际关系理论 / 对外政策",
+      aliases: ["Stephen Walt", "斯蒂芬·沃尔特"],
+      tags: ["国际关系", "联盟", "外交政策", "安全"],
+      description: "研究国际关系理论、联盟政治、外交政策与美国对外关系。"
+    },
+    {
+      title: "Graham Allison / 格雷厄姆·艾利森",
+      category: "国际关系与政治学",
+      url: scholarProfileUrl("CJ2bVm4AAAAJ"),
+      linkText: "谷歌",
+      level: "国际安全 / 大国关系",
+      aliases: ["格雷厄姆·艾利森"],
+      tags: ["国际安全", "大国关系", "危机管理", "美国外交"],
+      description: "研究国际安全、国家决策、大国关系与危机管理。"
+    },
+    {
+      title: "Robert O. Keohane / 罗伯特·基欧汉",
+      category: "国际关系与政治学",
+      url: scholarProfileUrl("J_ZCFrIAAAAJ"),
+      linkText: "谷歌",
+      level: "国际关系理论 / 国际制度",
+      aliases: ["Robert Keohane", "罗伯特·基欧汉"],
+      tags: ["国际制度", "合作", "全球治理", "国际关系理论"],
+      description: "国际关系理论的重要学者，研究国际制度、合作与全球治理。"
+    },
+    {
+      title: "Martha Finnemore / 玛莎·芬尼莫尔",
+      category: "国际关系与政治学",
+      url: scholarProfileUrl("wWfVvakAAAAJ"),
+      linkText: "谷歌",
+      level: "国际关系理论 / 建构主义",
+      aliases: ["玛莎·芬尼莫尔"],
+      tags: ["建构主义", "国际组织", "规范", "全球治理"],
+      description: "研究国际规范、国际组织、全球治理与国际关系建构主义理论。"
+    },
+    {
+      title: "Amitav Acharya / 阿米塔夫·阿查亚",
+      category: "国际关系与政治学",
+      url: scholarProfileUrl("zvAzvHoAAAAJ"),
+      linkText: "谷歌",
+      level: "国际关系 / 全球国际关系",
+      aliases: ["阿米塔夫·阿查亚"],
+      tags: ["全球国际关系", "区域主义", "东盟", "国际秩序"],
+      description: "研究全球国际关系理论、区域主义、东盟与亚洲国际秩序。"
+    },
+    {
+      title: "Francis Fukuyama / 弗朗西斯·福山",
+      category: "国际关系与政治学",
+      url: scholarProfileUrl("yysFidEAAAAJ"),
+      linkText: "谷歌",
+      level: "政治学 / 政治发展",
+      aliases: ["弗朗西斯·福山"],
+      tags: ["政治发展", "国家建设", "民主", "制度"],
+      description: "研究政治发展、国家能力、民主制度与政治秩序。"
+    },
+    {
+      title: "Alexander Wendt / 亚历山大·温特",
+      category: "国际关系与政治学",
+      url: scholarProfileUrl("r_IMLJMAAAAJ"),
+      linkText: "谷歌",
+      level: "国际关系理论 / 建构主义",
+      aliases: ["亚历山大·温特", "温特"],
+      tags: ["建构主义", "国际关系理论", "无政府文化", "国家身份"],
+      description: "社会建构主义代表学者，研究国际政治的社会理论、国家身份认同与国际体系文化。"
+    },
+    {
+      title: "David A. Lake / 戴维·莱克",
+      category: "国际关系与政治学",
+      url: scholarProfileUrl("uzqTdnoAAAAJ"),
+      linkText: "谷歌",
+      level: "国际政治经济学 / 国际秩序",
+      aliases: ["David Lake", "戴维·莱克", "大卫·莱克"],
+      tags: ["国际政治经济学", "国际层级", "全球治理", "美国外交"],
+      description: "研究国际政治经济学、国际关系中的权威与层级结构以及国际合作。"
+    },
+    {
+      title: "Wang Jisi / 王缉思",
+      category: "国际关系与政治学",
+      url: cnkiAuthorUrl("王缉思", "北京大学国际战略研究院"),
+      linkText: "知网",
+      institution: "北京大学国际战略研究院",
+            level: "国际关系 / 中国外交",
+      aliases: ["王缉思", "Wang Jisi"],
+      tags: ["国际关系", "中国外交", "中美关系", "国际战略"],
+      description: "研究中国外交、美国政治与中美关系，关注国际战略和地区秩序。"
+    },
+    {
+      title: "Qin Yaqing / 秦亚青",
+      category: "国际关系与政治学",
+      url: cnkiAuthorUrl("秦亚青", "山东大学政治学与公共管理学院"),
+      linkText: "知网",
+      institution: "山东大学政治学与公共管理学院",
+            level: "国际关系理论 / 全球治理",
+      aliases: ["秦亚青", "Qin Yaqing", "Yaqing Qin"],
+      tags: ["国际关系理论", "关系理论", "全球治理", "中国外交"],
+      description: "研究国际关系理论、关系理论、全球治理与中国外交。"
+    },
+    {
+      title: "Yan Xuetong / 阎学通",
+      category: "国际关系与政治学",
+      url: cnkiAuthorUrl("阎学通", "清华大学国际关系研究院"),
+      linkText: "知网",
+      institution: "清华大学国际关系研究院",
+            level: "国际关系 / 国际战略",
+      aliases: ["阎学通", "Yan Xuetong"],
+      tags: ["国际关系", "国际战略", "大国关系", "中国外交"],
+      description: "研究国际关系与中国外交，关注大国战略竞争和国际秩序。"
+    },
+    {
+      title: "Zheng Yongnian / 郑永年",
+      category: "国际关系与政治学",
+      url: cnkiAuthorUrl("郑永年", "香港中文大学（深圳）公共政策学院"),
+      linkText: "知网",
+      institution: "香港中文大学（深圳）公共政策学院",
+            level: "政治学 / 中国与全球治理",
+      aliases: ["郑永年", "Zheng Yongnian"],
+      tags: ["中国政治", "国家治理", "全球化", "国际关系"],
+      description: "研究中国政治、国家治理、比较政治与全球化。"
+    },
+    {
+      title: "Jin Canrong / 金灿荣",
+      category: "国际关系与政治学",
+      url: cnkiAuthorUrl("金灿荣", "中国人民大学国际关系学院"),
+      linkText: "知网",
+      institution: "中国人民大学国际关系学院",
+            level: "国际关系 / 中美关系",
+      aliases: ["金灿荣", "Jin Canrong"],
+      tags: ["国际关系", "美国政治", "中美关系", "外交政策"],
+      description: "研究美国政治、国际关系与中美战略互动。"
+    },
+    {
+      title: "Sun Chenghao / 孙成昊",
+      category: "国际关系与政治学",
+      url: "https://ciss.tsinghua.edu.cn/info/yjy/3925",
+      linkText: "主页",
+      institution: "清华大学战略与安全研究中心",
+      actions: [{ label: "知网", url: cnkiAuthorUrl("孙成昊", "清华大学战略与安全研究中心") }],
+      level: "国际安全 / 中美关系与 AI 治理",
+      aliases: ["孙成昊", "Sun Chenghao"],
+      tags: ["国际安全", "中美关系", "美国外交", "人工智能治理", "国际关系"],
+      description: "关注美国决策与外交、中美关系，以及人工智能与国际安全治理。"
+    },
+    {
+      title: "Tang Xiaoyang / 唐晓阳",
+      category: "国际关系与政治学",
+      url: "https://www.sss.tsinghua.edu.cn/info/1466/8080.htm",
+      linkText: "主页",
+      institution: "清华大学社会科学学院国际关系学系",
+      actions: [{ label: "知网", url: cnkiAuthorUrl("唐晓阳", "清华大学社会科学学院国际关系学系") }],
+      level: "国际发展 / 非洲研究",
+      aliases: ["唐晓阳", "Tang Xiaoyang"],
+      tags: ["国际发展", "非洲", "中非关系", "政治哲学", "发展合作"],
+      description: "研究国际发展、非洲事务与发展合作，关注中国和美国在非洲的合作模式。"
+    },
+    {
+      title: "Zhang Yunling / 张蕴岭",
+      category: "国际关系与政治学",
+      url: cnkiAuthorUrl("张蕴岭", "中国社会科学院亚太与全球战略研究院"),
+      linkText: "知网",
+      institution: "中国社会科学院亚太与全球战略研究院",
+            level: "国际关系 / 亚太区域合作",
+      aliases: ["张蕴岭", "Zhang Yunling"],
+      tags: ["亚太", "区域合作", "东亚", "东盟"],
+      description: "研究亚太区域合作、东亚经济与东盟及周边关系。"
+    },
+    {
+      title: "Shi Yinhong / 时殷弘",
+      category: "国际关系与政治学",
+      url: cnkiAuthorUrl("时殷弘", "中国人民大学国际关系学院"),
+      linkText: "知网",
+      institution: "中国人民大学国际关系学院",
+      level: "国际战略 / 中美关系与外交史",
+      aliases: ["时殷弘", "Shi Yinhong"],
+      tags: ["国际战略", "中美关系", "国际关系史", "东亚安全", "中国外交"],
+      description: "研究国际战略、现代国际关系史、中美关系与中国对外政策。"
+    },
+    {
+      title: "Da Wei / 达巍",
+      category: "国际关系与政治学",
+      url: cnkiAuthorUrl("达巍", "清华大学战略与安全研究中心"),
+      linkText: "知网",
+      institution: "清华大学战略与安全研究中心",
+      level: "国际安全 / 美国政治与中美关系",
+      aliases: ["达巍", "Da Wei"],
+      tags: ["中美关系", "美国政治", "美国外交", "国际安全"],
+      description: "研究美国政治与外交、中美战略关系及国际安全议题。"
+    },
+    {
+      title: "Wang Gungwu / 王赓武",
+      category: "东南亚与区域研究",
+      url: scholarProfileUrl("1iqlUbcAAAAJ"),
+      linkText: "谷歌",
+      level: "东南亚研究 / 华侨华人史",
+      aliases: ["王赓武", "Wang Gungwu"],
+      tags: ["东南亚", "华侨华人", "中国与东南亚", "历史"],
+      description: "东南亚史与华侨华人研究的重要学者，研究中国、东南亚与区域历史。"
+    },
+    {
+      title: "Evelyn Goh / 吴慧娟",
+      category: "东南亚与区域研究",
+      url: scholarProfileUrl("kWlzzwEAAAAJ"),
+      linkText: "谷歌",
+      level: "国际关系 / 东亚与东南亚",
+      aliases: ["Evelyn Goh", "吴慧娟"],
+      tags: ["东南亚", "东亚", "大国关系", "国际秩序"],
+      description: "研究东亚与东南亚国际关系、大国互动、区域秩序和战略文化。"
+    },
+    {
+      title: "Edward Aspinall / 爱德华·阿斯皮纳尔",
+      category: "东南亚与区域研究",
+      url: scholarProfileUrl("3GsRUOQAAAAJ"),
+      linkText: "谷歌",
+      level: "东南亚政治 / 印度尼西亚",
+      aliases: ["Edward Aspinall", "爱德华·阿斯皮纳尔"],
+      tags: ["东南亚", "印度尼西亚", "民主", "政治运动"],
+      description: "研究印度尼西亚与东南亚政治、民主转型、选举及政治运动。"
+    },
+    {
+      title: "Thitinan Pongsudhirak / 提提南·蓬素迪拉",
+      category: "东南亚与区域研究",
+      url: scholarProfileUrl("IjRkt2QAAAAJ"),
+      linkText: "谷歌",
+      level: "东南亚政治 / 泰国",
+      aliases: ["Thitinan Pongsudhirak", "提提南"],
+      tags: ["东南亚", "泰国", "外交政策", "区域政治"],
+      description: "研究泰国政治、外交政策、东盟与东南亚区域事务。"
+    },
+    {
+      title: "Deborah Brautigam / 黛博拉·布罗蒂加姆",
+      category: "东南亚与区域研究",
+      url: scholarProfileUrl("2EoYN58AAAAJ"),
+      linkText: "谷歌",
+      level: "发展研究 / 中国与非洲",
+      aliases: ["黛博拉·布罗蒂加姆"],
+      tags: ["中国与非洲", "发展融资", "对外投资", "区域研究"],
+      description: "研究中国与非洲关系、发展融资、贸易和海外投资。"
+    },
+    {
+      title: "James C. Scott / 詹姆斯·斯科特",
+      category: "东南亚与区域研究",
+      url: scholarProfileUrl("PfjLsNIAAAAJ"),
+      linkText: "谷歌",
+      level: "东南亚研究 / 政治人类学",
+      aliases: ["James Scott", "詹姆斯·斯科特"],
+      tags: ["东南亚", "政治人类学", "国家与社会", "农民"],
+      description: "政治学与人类学研究的重要学者，代表议题包括东南亚、国家治理与基层社会。"
+    },
+    {
+      title: "Thomas Pepinsky / 托马斯·佩宾斯基",
+      category: "东南亚与区域研究",
+      url: scholarProfileUrl("kUbh19wAAAAJ"),
+      linkText: "谷歌",
+      level: "东南亚比较政治 / 政治经济学",
+      aliases: ["托马斯·佩宾斯基", "Tom Pepinsky"],
+      tags: ["东南亚", "印度尼西亚", "马来西亚", "比较政治", "政治经济学"],
+      description: "研究东南亚比较政治与政治经济学，重点关注印度尼西亚、马来西亚的威权、选举与金融政治。"
+    },
+    {
+      title: "Jonathan Rigg / 乔纳森·里格",
+      category: "东南亚与区域研究",
+      url: scholarProfileUrl("xPMV4GYAAAAJ"),
+      linkText: "谷歌",
+      level: "东南亚发展地理 / 城乡变迁",
+      aliases: ["乔纳森·里格"],
+      tags: ["东南亚", "发展地理", "农村变迁", "贫困", "区域发展"],
+      description: "研究东南亚农村生计、城乡转型、贫困与社会经济变迁。"
+    },
+    {
+      title: "Zhai Kun / 翟崑",
+      category: "东南亚与区域研究",
+      url: cnkiAuthorUrl("翟崑", "北京大学国际关系学院"),
+      linkText: "知网",
+      institution: "北京大学国际关系学院",
+            level: "东南亚研究 / 东盟",
+      aliases: ["翟崑", "翟昆", "Zhai Kun"],
+      tags: ["东南亚", "东盟", "中国外交", "区域合作"],
+      description: "研究东南亚、东盟与中国周边外交，关注区域合作。"
+    },
+    {
+      title: "Zhuang Guotu / 庄国土",
+      category: "东南亚与区域研究",
+      url: cnkiAuthorUrl("庄国土", "厦门大学国际关系学院／南洋研究院"),
+      linkText: "知网",
+      institution: "厦门大学国际关系学院／南洋研究院",
+            level: "东南亚研究 / 华侨华人史",
+      aliases: ["庄国土", "Zhuang Guotu"],
+      tags: ["东南亚", "华侨华人", "区域史", "中国与东南亚"],
+      description: "研究东南亚史、华侨华人与中国—东南亚关系。"
+    },
+    {
+      title: "Gu Xiaosong / 古小松",
+      category: "东南亚与区域研究",
+      url: cnkiAuthorUrl("古小松", "海南热带海洋学院东盟研究院"),
+      linkText: "知网",
+      institution: "海南热带海洋学院东盟研究院",
+            level: "东南亚研究 / 越南",
+      aliases: ["古小松", "Gu Xiaosong"],
+      tags: ["东南亚", "越南", "东盟", "区域合作"],
+      description: "研究越南、东南亚政治与中国—东盟关系。"
+    },
+    {
+      title: "Du Lan / 杜兰",
+      category: "东南亚与区域研究",
+      url: "https://www.ciis.org.cn/yjry/202512/t20251218_10172.html",
+      linkText: "主页",
+      institution: "中国国际问题研究院亚太研究所",
+      actions: [{ label: "知网", url: cnkiAuthorUrl("杜兰", "中国国际问题研究院亚太研究所") }],
+      level: "东南亚形势 / 美国亚太政策",
+      aliases: ["杜兰", "Du Lan"],
+      tags: ["东南亚", "东盟", "美国亚太政策", "中国周边外交", "中缅关系"],
+      description: "研究东南亚形势、美国亚太政策、中国周边外交与中国—东盟关系。"
+    },
+    {
+      title: "Li Chenyang / 李晨阳",
+      category: "东南亚与区域研究",
+      url: cnkiAuthorUrl("李晨阳", "云南大学国际关系研究院"),
+      linkText: "知网",
+      institution: "云南大学国际关系研究院",
+      level: "东南亚研究 / 缅甸与东盟",
+      aliases: ["李晨阳", "Li Chenyang"],
+      tags: ["东南亚", "缅甸", "东盟", "中缅关系", "周边外交"],
+      description: "研究缅甸政治外交、东盟一体化与中国—东南亚关系。"
+    },
+    {
+      title: "Cao Yunhua / 曹云华",
+      category: "东南亚与区域研究",
+      url: cnkiAuthorUrl("曹云华", "暨南大学国际关系学院／华侨华人研究院"),
+      linkText: "知网",
+      institution: "暨南大学国际关系学院／华侨华人研究院",
+      level: "东南亚经济政治 / 华侨华人",
+      aliases: ["曹云华", "Cao Yunhua"],
+      tags: ["东南亚", "华侨华人", "东盟", "区域经济"],
+      description: "研究东南亚经济与政治发展、海外华人社会及中国—东盟合作。"
+    },
+    {
+      title: "Elinor Ostrom / 埃莉诺·奥斯特罗姆",
+      category: "社会科学与公共政策",
+      url: scholarProfileUrl("RKN66-kAAAAJ"),
+      linkText: "谷歌",
+      level: "政治经济学 / 公共治理",
+      aliases: ["埃莉诺·奥斯特罗姆"],
+      tags: ["公共治理", "集体行动", "公共资源", "制度"],
+      description: "研究公共资源治理、集体行动与多中心制度安排。"
+    },
+    {
+      title: "Judith Butler / 朱迪斯·巴特勒",
+      category: "社会科学与公共政策",
+      url: scholarProfileUrl("NCOGqg8AAAAJ"),
+      linkText: "谷歌",
+      level: "哲学 / 性别研究",
+      aliases: ["朱迪斯·巴特勒"],
+      tags: ["哲学", "性别研究", "政治理论", "社会运动"],
+      description: "研究性别理论、政治哲学、伦理与社会运动。"
+    },
+    {
+      title: "David Harvey / 大卫·哈维",
+      category: "社会科学与公共政策",
+      url: scholarProfileUrl("EBvugA0AAAAJ"),
+      linkText: "谷歌",
+      level: "地理学 / 政治经济学",
+      aliases: ["大卫·哈维"],
+      tags: ["地理学", "城市", "资本主义", "政治经济学"],
+      description: "研究批判地理学、城市化、资本积累与政治经济。"
+    },
+    {
+      title: "Timur Kuran / 提穆尔·库兰",
+      category: "社会科学与公共政策",
+      url: scholarProfileUrl("zgPXIvMAAAAJ"),
+      linkText: "谷歌",
+      level: "政治经济学 / 制度与社会变迁",
+      aliases: ["提穆尔·库兰"],
+      tags: ["政治经济学", "制度", "社会变迁", "中东"],
+      description: "研究制度、社会变迁、偏好伪装与中东经济史。"
+    },
+    {
+      title: "Amartya Sen / 阿马蒂亚·森",
+      category: "社会科学与公共政策",
+      url: scholarProfileUrl("sLNFo0sAAAAJ"),
+      linkText: "谷歌",
+      level: "福利经济学 / 社会正义与公共政策",
+      aliases: ["阿马蒂亚·森", "阿马蒂亚·库马尔·森"],
+      tags: ["福利经济学", "可行能力", "社会选择", "贫困", "社会正义"],
+      description: "诺贝尔经济学奖得主，提出可行能力方法，研究社会选择、福利经济学、贫困与公平正义。"
+    },
+    {
+      title: "Matthew Desmond / 马修·德斯蒙德",
+      category: "社会科学与公共政策",
+      url: scholarProfileUrl("FqLYrAEAAAAJ"),
+      linkText: "谷歌",
+      level: "社会学 / 贫困与住房政策",
+      aliases: ["马修·德斯蒙德"],
+      tags: ["社会学", "城市贫困", "住房政策", "社会不平等", "公共政策"],
+      description: "研究城市贫困、居住驱逐、社会分层与住房公共政策。"
+    },
+    {
+      title: "Zhou Xueguang / 周雪光",
+      category: "社会科学与公共政策",
+      url: "https://profiles.stanford.edu/xueguang-zhou",
+      linkText: "主页",
+      institution: "斯坦福大学社会学系／清华大学",
+      actions: [{ label: "知网", url: cnkiAuthorUrl("周雪光", "斯坦福大学社会学系") }],
+      level: "组织社会学 / 中国国家治理",
+      aliases: ["周雪光", "Xueguang Zhou", "Zhou Xueguang"],
+      tags: ["组织社会学", "国家治理", "科层制", "制度变迁", "基层治理"],
+      description: "研究组织社会学、科层组织运行、中国国家治理的制度逻辑与社会分层。"
+    },
+    {
+      title: "Xue Lan / 薛澜",
+      category: "社会科学与公共政策",
+      url: cnkiAuthorUrl("薛澜", "清华大学公共管理学院"),
+      linkText: "知网",
+      institution: "清华大学公共管理学院／苏世民书院",
+      level: "公共政策 / 科技创新与 AI 治理",
+      aliases: ["薛澜", "Xue Lan"],
+      tags: ["公共政策", "公共管理", "科技创新政策", "危机管理", "人工智能治理"],
+      description: "研究公共政策与治理、国家创新体系、应急管理及人工智能全球治理。"
+    },
+    {
+      title: "Yu Keping / 俞可平",
+      category: "社会科学与公共政策",
+      url: cnkiAuthorUrl("俞可平", "北京大学政府管理学院"),
+      linkText: "知网",
+      institution: "北京大学政府管理学院",
+      level: "政治学理论 / 治理与善治",
+      aliases: ["俞可平", "Yu Keping"],
+      tags: ["治理与善治", "政治学理论", "政府创新", "国家治理", "公共管理"],
+      description: "研究政治哲学、治理与善治理论、政府创新及中国政治发展。"
+    },
+    {
+      title: "Geoffrey Hinton / 杰弗里·辛顿",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("JicYPdAAAAAJ"),
+      linkText: "谷歌",
+      level: "人工智能 / 深度学习",
+      aliases: ["杰弗里·辛顿"],
+      tags: ["人工智能", "机器学习", "神经网络", "深度学习"],
+      description: "人工智能与机器学习领域的重要研究者，代表方向包括神经网络和深度学习。"
+    },
+    {
+      title: "Yann LeCun / 杨立昆",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("WLN3QrAAAAAJ"),
+      linkText: "谷歌",
+      level: "人工智能 / 计算机视觉",
+      aliases: ["杨立昆", "Yann LeCun"],
+      tags: ["人工智能", "机器学习", "计算机视觉", "神经网络"],
+      description: "研究机器学习、计算机视觉、神经网络与自监督学习。"
+    },
+    {
+      title: "Yoshua Bengio / 约书亚·本吉奥",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("kukA0LcAAAAJ"),
+      linkText: "谷歌",
+      level: "人工智能 / 深度学习",
+      aliases: ["约书亚·本吉奥"],
+      tags: ["人工智能", "机器学习", "深度学习", "安全"],
+      description: "研究机器学习、深度学习与人工智能安全。"
+    },
+    {
+      title: "Fei-Fei Li / 李飞飞",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("rDfyQnIAAAAJ"),
+      linkText: "谷歌",
+      level: "人工智能 / 计算机视觉",
+      aliases: ["李飞飞", "Fei-Fei Li"],
+      tags: ["人工智能", "计算机视觉", "数据集", "人本AI"],
+      description: "研究计算机视觉、视觉数据集、人本人工智能与 AI 社会影响。"
+    },
+    {
+      title: "Andrew Ng / 吴恩达",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("mG4imMEAAAAJ"),
+      linkText: "谷歌",
+      level: "人工智能 / 机器学习",
+      aliases: ["吴恩达", "Andrew Ng"],
+      tags: ["人工智能", "机器学习", "教育", "深度学习"],
+      description: "研究机器学习、深度学习与 AI 教育应用。"
+    },
+    {
+      title: "Stuart Russell / 斯图尔特·罗素",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("2oy3OXYAAAAJ"),
+      linkText: "谷歌",
+      level: "人工智能 / 智能体与安全",
+      aliases: ["斯图尔特·罗素"],
+      tags: ["人工智能", "智能体", "AI安全", "计算机科学"],
+      description: "研究人工智能基础理论、智能体与 AI 安全。"
+    },
+    {
+      title: "Timnit Gebru / 蒂姆尼特·格布鲁",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("lemnAcwAAAAJ"),
+      linkText: "谷歌",
+      level: "人工智能 / 算法公平",
+      aliases: ["蒂姆尼特·格布鲁"],
+      tags: ["人工智能", "算法公平", "数据", "社会影响"],
+      description: "研究 AI 数据集、算法偏见、问责与技术对社会的影响。"
+    },
+    {
+      title: "Demis Hassabis / 德米斯·哈萨比斯",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("dYpPMQEAAAAJ"),
+      linkText: "谷歌",
+      level: "人工智能 / 神经科学",
+      aliases: ["德米斯·哈萨比斯"],
+      tags: ["人工智能", "神经科学", "科学发现", "强化学习"],
+      description: "研究人工智能、神经科学与计算方法在科学发现中的应用。"
+    },
+    {
+      title: "Judea Pearl / 朱迪亚·珀尔",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("bAipNH8AAAAJ"),
+      linkText: "谷歌",
+      level: "人工智能 / 因果推断",
+      aliases: ["朱迪亚·珀尔"],
+      tags: ["因果推断", "贝叶斯网络", "人工智能", "概率推理"],
+      description: "图灵奖得主，奠定贝叶斯网络与现代因果推断理论体系。"
+    },
+    {
+      title: "Kaiming He / 何恺明",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("DhtAFkwAAAAJ"),
+      linkText: "谷歌",
+      level: "计算机视觉 / 深度学习",
+      aliases: ["何恺明", "Kaiming He"],
+      tags: ["计算机视觉", "深度学习", "残差网络", "自监督学习", "生成模型"],
+      description: "提出残差网络（ResNet）、Mask R-CNN 与掩码自编码器（MAE），深耕视觉表征与生成模型。"
+    },
+    {
+      title: "Ilya Sutskever / 伊利亚·苏茨克维",
+      category: "人工智能与计算机科学",
+      url: scholarProfileUrl("x04W_mMAAAAJ"),
+      linkText: "谷歌",
+      level: "深度学习 / 大语言模型",
+      aliases: ["伊利亚·苏茨克维", "苏茨克维"],
+      tags: ["深度学习", "大语言模型", "序列建模", "神经网络", "AI安全"],
+      description: "参与提出 AlexNet、Seq2Seq 与 GPT 系列架构，关注深度学习规模化与超级智能安全。"
+    },
+    {
+      title: "Zhou Zhihua / 周志华",
+      category: "人工智能与计算机科学",
+      url: cnkiAuthorUrl("周志华", "南京大学人工智能学院"),
+      linkText: "知网",
+      institution: "南京大学人工智能学院",
+            level: "人工智能 / 机器学习",
+      aliases: ["周志华", "Zhou Zhihua"],
+      tags: ["人工智能", "机器学习", "数据挖掘", "计算机科学"],
+      description: "研究机器学习、数据挖掘与人工智能理论和应用。"
+    },
+    {
+      title: "Tan Tieniu / 谭铁牛",
+      category: "人工智能与计算机科学",
+      url: cnkiAuthorUrl("谭铁牛", "南京大学"),
+      linkText: "知网",
+      institution: "南京大学／中国科学院自动化研究所",
+      level: "计算机视觉 / 模式识别与 AI 治理",
+      aliases: ["谭铁牛", "Tan Tieniu"],
+      tags: ["计算机视觉", "模式识别", "生物特征识别", "人工智能治理"],
+      description: "研究图像处理、计算机视觉、模式识别与人工智能安全治理。"
+    },
+    {
+      title: "Liu Zhiyuan / 刘知远",
+      category: "人工智能与计算机科学",
+      url: cnkiAuthorUrl("刘知远", "清华大学计算机科学与技术系"),
+      linkText: "知网",
+      institution: "清华大学计算机科学与技术系",
+      level: "自然语言处理 / 大模型与知识图谱",
+      aliases: ["刘知远", "Liu Zhiyuan"],
+      tags: ["自然语言处理", "大语言模型", "知识图谱", "表示学习", "人工智能"],
+      description: "研究自然语言处理、表示学习、知识图谱与大语言模型基础技术。"
+    },
+  ];
+
+  return { journals, dataSources, thinkTanks, newsSources, governmentSites, aiSources, scholars, CNKI_ADVANCED_SEARCH };
 });
