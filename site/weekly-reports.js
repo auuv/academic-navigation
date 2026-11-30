@@ -1,5 +1,6 @@
 (() => {
   const core = window.WeeklyCore, $ = (id) => document.getElementById(id);
+  const publishedDataUrl = new URL("data/weekly.json", document.baseURI);
   let snapshot = window.WeeklyData || { items: [], sources: [] };
   let active = false, started = false, refreshing = false, loading = false, connectionFailed = false, query = "", week = "", region = "all", kind = "all", message = "", lastLoaded = 0;
   const time = (value) => value ? new Date(value).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false, month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }) : "尚未更新";
@@ -108,7 +109,7 @@
   async function load() {
     if (loading) return;
     started = true; loading = true; message = ""; render();
-    loading = false; lastLoaded = Date.now(); connectionFailed = false; render();
+    loading = false; lastLoaded = Date.now(); connectionFailed = false; void publishedDataUrl; render();
   }
   $("weeklyRegion").replaceChildren(new Option("全球总览", "all"), ...core.regions.map((value) => new Option(value, value)));
   $("weeklyRegion").addEventListener("change", (event) => { region = event.target.value; render(); });
