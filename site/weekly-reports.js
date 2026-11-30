@@ -2,13 +2,6 @@
   const core = window.WeeklyCore, $ = (id) => document.getElementById(id);
   let snapshot = window.WeeklyData || { items: [], sources: [] };
   let active = false, started = false, refreshing = false, loading = false, connectionFailed = false, query = "", week = "", region = "all", kind = "all", message = "", lastLoaded = 0;
-  const fileMode = location.protocol === "file:";
-  const pageUrl = new URL(location.href);
-  let requestedUpdate = !fileMode && pageUrl.searchParams.get("weekly-update") === "1";
-  if (requestedUpdate) {
-    pageUrl.searchParams.delete("weekly-update");
-    history.replaceState(history.state, "", pageUrl.pathname + pageUrl.search + pageUrl.hash);
-  }
   const time = (value) => value ? new Date(value).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false, month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }) : "尚未更新";
   const currentWeek = () => snapshot.currentWeek || core.weekStart();
   const weeks = () => [...new Set([currentWeek(), ...(snapshot.items || []).map((item) => item.week)])].sort().reverse();
@@ -22,14 +15,6 @@
     const el = node("a", "", title), href = core.canonicalUrl(url);
     if (href) el.href = href;
     el.target = "_blank"; el.rel = "noopener noreferrer"; return el;
-  }
-  async function api(refresh = false) {
-    const response = await fetch(`/api/weekly-reports${refresh ? "/refresh" : ""}`, { method: refresh ? "POST" : "GET", cache: "no-store", signal: AbortSignal.timeout(refresh ? 105000 : 8000),
-      ...(refresh ? { headers: { "Content-Type": "application/json" }, body: "{}" } : {}) });
-    const data = await response.json();
-    if (!response.ok) throw new Error(data.error || "周报接口暂不可用");
-    if (!Array.isArray(data.items) || !Array.isArray(data.sources)) throw new Error("周报数据格式无效");
-    return data;
   }
   function renderRows(target, rows, label) {
     target.replaceChildren();
@@ -76,10 +61,10 @@
     $("weeklyPrevious").disabled = index === availableWeeks.length - 1 || refreshing;
     $("weeklyNext").disabled = index <= 0 || refreshing;
     const refreshButton = $("weeklyRefresh");
-    refreshButton.disabled = refreshing || loading && !fileMode;
-    refreshButton.setAttribute("aria-busy", String(refreshing || loading && !fileMode));
-    $("weeklyRefreshLabel").textContent = fileMode ? "连接并更新本周" : refreshing ? "正在更新…" : loading ? "正在读取…" : connectionFailed ? "重试更新" : "更新本周";
-    refreshButton.title = fileMode ? "打开本机服务并更新本周；当前本地文件保留离线快照" : refreshing ? "正在读取公开来源，完成后可再次更新" : loading ? "正在连接本机周报服务，最长等待 8 秒" : "检查公开来源并更新本周内容";
+    refreshButton.disabled = refreshing || loading;
+    refreshButton.setAttribute("aria-busy", String(refreshing || loading));
+    $("weeklyRefreshLabel").textContent = refreshing ? "正在更新…" : loading ? "正在读取…" : "更新本周";
+    refreshButton.title = "周报由 GitHub Actions 定时采集并发布；点击重新读取已发布快照";
     $("weeklyWeek").disabled = loading;
     const issue = core.selectIssue(snapshot.items || [], week, { region, query });
     $("weeklyNewsSection").hidden = kind === "report";
@@ -116,25 +101,14 @@
     $("weeklyExport").disabled = !issue.news.length && !issue.reports.length;
   }
   async function refresh() {
-    if (fileMode) { location.assign("http://127.0.0.1:4173/?weekly-update=1#weekly"); return; }
     if (refreshing || loading) return;
-    refreshing = true; message = ""; render();
-    try {
-      snapshot = await api(true);
-      connectionFailed = false;
-      if (!snapshot.sources.some((source) => source.state === "completed")) message = snapshot.sources.some((source) => source.state === "deferred") ? "部分来源仍在站方要求的访问间隔内，保留已保存内容。" : "本次来源均未读取成功，保留上次周报内容。";
-    } catch { connectionFailed = true; message = "更新暂未完成，仍显示已保存的周报；可点击“重试更新”。"; }
-    finally { refreshing = false; render(); }
+    message = "线上版本采用静态快照，新的新闻与报告由 GitHub Actions 定时采集后发布。";
+    render();
   }
   async function load() {
     if (loading) return;
     started = true; loading = true; message = ""; render();
-    const forceUpdate = requestedUpdate; requestedUpdate = false;
-    if (fileMode) { loading = false; message = "当前为本地文件快照，点击“连接并更新本周”可打开本机服务并开始更新。"; render(); return; }
-    try { snapshot = await api(); lastLoaded = Date.now(); connectionFailed = false; }
-    catch { connectionFailed = true; message = "本机周报服务未连接，暂时显示内置快照；可点击“重试更新”。"; }
-    finally { loading = false; render(); }
-    if (!message && (forceUpdate || snapshot.stale)) refresh();
+    loading = false; lastLoaded = Date.now(); connectionFailed = false; render();
   }
   $("weeklyRegion").replaceChildren(new Option("全球总览", "all"), ...core.regions.map((value) => new Option(value, value)));
   $("weeklyRegion").addEventListener("change", (event) => { region = event.target.value; render(); });

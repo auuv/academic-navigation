@@ -477,21 +477,8 @@ function formatDateTime(value) {
 }
 
 async function refreshLocalDocumentsFromServer() {
-  if (window.location.protocol === "file:") return;
-  try {
-    const response = await fetch("/api/local-documents", { cache: "no-store" });
-    if (!response.ok) return;
-    const data = await response.json();
-    if (!Array.isArray(data.documents)) return;
-
-    localDocuments = data.documents;
-    localDocumentsMeta = data.meta || {};
-    window.LOCAL_DOCUMENTS = localDocuments;
-    window.LOCAL_DOCUMENTS_META = localDocumentsMeta;
-    renderResourceFilters();
-    renderLocalDocuments();
-  } catch {
-  }
+  // GitHub Pages is a static deployment. Local document indexing is available
+  // only in the local development version and must not call a missing backend.
 }
 
 function modeItems(mode) {
@@ -999,7 +986,7 @@ function documentFolder(item) {
   return {
     name: pathParts.at(-1) || "阅读下载文献",
     path: folderPath,
-    displayPath: folderPath || localDocumentsMeta.sourceDir || "/Users/along/阅读下载文献",
+    displayPath: folderPath || "文献库",
     fileName
   };
 }
@@ -1024,7 +1011,7 @@ function groupedLocalDocuments(items) {
 }
 
 function documentDisplayPath(pathValue) {
-  const base = localDocumentsMeta.sourceDir || "/Users/along/阅读下载文献";
+  const base = "文献库";
   const path = normalizeDocumentPath(pathValue);
   return path ? `${base}/${path}` : base;
 }
@@ -1079,29 +1066,7 @@ function createFileRow(item) {
   actions.insertBefore(createStarButton(item, "documents"), actions.firstChild);
   const openButton = row.querySelector(".open-link");
   openButton.addEventListener("click", async () => {
-    if (window.location.protocol === "file:") {
-      window.open(item.url, "_blank", "noopener");
-      return;
-    }
-    const label = openButton.textContent;
-    openButton.disabled = true;
-    openButton.textContent = "打开中";
-    try {
-      const response = await fetch(`/api/open-local-document?path=${encodeURIComponent(item.path || "")}`, {
-        method: "POST",
-        cache: "no-store"
-      });
-      if (!response.ok) throw new Error("Open failed");
-      openButton.textContent = "已打开";
-      window.setTimeout(() => {
-        openButton.textContent = label;
-        openButton.disabled = false;
-      }, 1200);
-    } catch {
-      openButton.textContent = label;
-      openButton.disabled = false;
-      window.open(item.url, "_blank", "noopener");
-    }
+    window.open(item.url, "_blank", "noopener");
   });
   return row;
 }
