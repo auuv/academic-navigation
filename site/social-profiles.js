@@ -17,6 +17,17 @@
     ["King Abdullah II / 阿卜杜拉二世", "政界 · 中东", "约旦国王账号", "KingAbdullahII"],
     ["Mohamed bin Zayed / 穆罕默德·本·扎耶德", "政界 · 中东", "阿联酋政治人物", "MohamedBinZayed"],
     ["Lawrence Wong / 黄循财", "政界 · 东南亚", "新加坡政治人物，Facebook 页面", "https://www.facebook.com/LawrenceWongST", "https://www.mof.gov.sg/news-resources/newsroom/2025-budget-statement-to-be-delivered-on-tuesday-18-february-2025-at-3-30pm/"],
+    ["Anwar Ibrahim / 安瓦尔", "政界 · 东南亚", "马来西亚政治人物", "anwaribrahim"],
+    ["Prabowo Subianto / 普拉博沃", "政界 · 东南亚", "印度尼西亚总统活动职位账号", "https://www.instagram.com/presidenrepublikindonesia/"],
+    ["Ferdinand Marcos Jr. / 小马科斯", "政界 · 东南亚", "菲律宾政治人物", "bongbongmarcos"],
+    ["Hun Manet / 洪玛奈", "政界 · 东南亚", "柬埔寨政治人物", "https://www.facebook.com/dr.hunmanetofcambodia"],
+    ["Anutin Charnvirakul / 阿努廷", "政界 · 东南亚", "泰国政治人物", "https://www.facebook.com/nituna1966"],
+    ["越南政府信息门户 / Vietnam Government", "政界 · 东南亚", "越南政府及总理活动信息账号", "https://www.facebook.com/thongtinchinhphu", "https://chinhphu.vn/"],
+    ["Kao Kim Hourn / 高金洪", "国际组织与央行", "东盟秘书长，东南亚区域事务", "hourn_kao", "https://asean.org/"],
+    ["ASEAN / 东盟秘书处", "东盟与东南亚机构", "东盟官方账号", "ASEAN", "https://asean.org/"],
+    ["ISEAS – Yusof Ishak Institute / 尤索夫·伊萨东南亚研究所", "东盟与东南亚机构", "新加坡东南亚研究机构", "https://www.facebook.com/iseas.edu.sg", "https://www.iseas.edu.sg/"],
+    ["ERIA / 东盟与东亚经济研究院", "东盟与东南亚机构", "东盟与东亚经济政策研究机构", "ERIAorg", "https://www.eria.org/"],
+    ["CSIS Indonesia / 印度尼西亚战略与国际研究中心", "东盟与东南亚机构", "印度尼西亚政策研究机构", "csisindonesia", "https://www.csis.or.id/"],
     ["António Guterres / 古特雷斯", "国际组织与央行", "联合国秘书长公共发声账号", "antonioguterres", "https://www.un.org/sg/en/about-secretary-general"],
     ["Kristalina Georgieva / 格奥尔基耶娃", "国际组织与央行", "国际货币基金组织总裁", "KGeorgieva", "https://www.imf.org/en/Social-Hub"],
     ["Christine Lagarde / 拉加德", "国际组织与央行", "欧洲央行行长", "lagarde", "https://www.ecb.europa.eu/services/socialmedia/html/index.en.html"],
@@ -39,7 +50,7 @@
   ];
   return rows.map(([title, category, level, account, reference]) => {
     const url = account.startsWith("https://") ? account : `https://x.com/${account}`;
-    const platform = url.includes("facebook.com") ? "Facebook" : url.includes("x.com/") ? "X" : "个人网站";
+    const platform = url.includes("facebook.com") ? "Facebook" : url.includes("instagram.com") ? "Instagram" : url.includes("youtube.com") ? "YouTube" : url.includes("x.com/") ? "X" : "网站";
     const extras = {
       "Lawrence Wong / 黄循财": [{ label: "YouTube", url: "https://www.youtube.com/@Lawrence_Wong" }, { label: "Instagram", url: "https://www.instagram.com/lawrencewongst/" }],
       "Christine Lagarde / 拉加德": [{ label: "Instagram", url: "https://www.instagram.com/christinelagarde/" }],
