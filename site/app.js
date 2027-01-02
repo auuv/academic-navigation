@@ -6,7 +6,7 @@ const { sources: gasSources, categories: gasCategories } = window.GasProjectCata
 
 const socialProfiles = window.SocialProfiles || [];
 const resourceCategoryOrder = {
-  social: ["政界 · 东亚", "政界 · 东南亚", "政界 · 南亚", "政界 · 欧洲", "政界 · 北美", "政界 · 拉美", "政界 · 中东", "政界 · 非洲", "国际组织与央行", "经济与公共政策", "财经与产业", "科技与科研"],
+  social: ["政界 · 东亚", "政界 · 东南亚", "政界 · 南亚", "政界 · 欧洲", "政界 · 北美", "政界 · 拉美", "政界 · 中东", "政界 · 非洲", "东盟与东南亚机构", "国际组织与央行", "经济与公共政策", "财经与产业", "科技与科研"],
   gas: gasCategories,
   journals: [
     "检索入口与工作论文",
