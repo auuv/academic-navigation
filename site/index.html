@@ -15,7 +15,8 @@
     <script src="weekly-core.js?v=20261030-sources" defer></script>
     <script src="weekly-data.js?v=20261030-sources" defer></script>
     <script src="weekly-reports.js?v=20261030-refresh" defer></script>
-    <script src="app.js?v=20261130-cnki-author-node" defer></script>
+    <script src="social-profiles.js?v=1" defer></script>
+    <script src="app.js?v=20261130-social" defer></script>
   </head>
   <body>
     <div class="app-shell">
@@ -39,6 +40,7 @@
           <button class="mode-tab" type="button" data-mode="scholars" aria-controls="scholarsPanel" aria-pressed="false">学者导航</button>
           <button class="mode-tab" type="button" data-mode="thinktanks" aria-controls="thinkTankPanel" aria-pressed="false">智库导航</button>
           <button class="mode-tab" type="button" data-mode="news" aria-controls="newsPanel" aria-pressed="false">新闻导航</button>
+          <button class="mode-tab" type="button" data-mode="social" aria-controls="socialPanel" aria-pressed="false">人物社交媒体</button>
           <button class="mode-tab" type="button" data-mode="governments" aria-controls="governmentPanel" aria-pressed="false">政府网站</button>
           <button class="mode-tab" type="button" data-mode="ai" aria-controls="aiPanel" aria-pressed="false">AI动态</button>
           
@@ -51,7 +53,7 @@
 
         
 
-        <section class="filter-block" data-mode-control="journals scholars thinktanks news governments ai gas" aria-labelledby="resourceFiltersTitle">
+        <section class="filter-block" data-mode-control="journals scholars thinktanks news social governments ai gas" aria-labelledby="resourceFiltersTitle">
           <div class="block-title" id="resourceFiltersTitle">资源分类</div>
           <div id="resourceCategoryList" class="chip-list"></div>
         </section>
@@ -152,6 +154,15 @@
           </header>
 
           <div id="newsGrid" class="card-grid"></div>
+        </section>
+
+        <section id="socialPanel" class="panel-section" hidden aria-labelledby="socialTitle">
+          <header class="section-header">
+            <div><p class="eyebrow">People on Social Media</p><h2 id="socialTitle">人物社交媒体</h2>
+              <p>按领域和地区浏览全球公共人物的公开账号。职位账号由相关办公室运营，卡片标注账号性质。</p></div>
+            <div class="counter-card"><strong id="socialCount">0</strong><span>匹配人物</span></div>
+          </header>
+          <div id="socialGrid" class="card-grid"></div>
         </section>
 
         <section id="governmentPanel" class="panel-section" hidden aria-labelledby="governmentTitle">
