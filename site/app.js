@@ -1,10 +1,12 @@
 const STORAGE_KEY = "journal-data-navigator:v6";
-const MODES = new Set(["journals", "scholars", "thinktanks", "news", "governments", "ai", "documents", "gas", "weekly"]);
+const MODES = new Set(["journals", "scholars", "thinktanks", "news", "social", "governments", "ai", "documents", "gas", "weekly"]);
 const STAR_FILTER = "星标";
 const { journals, scholars, thinkTanks, newsSources, governmentSites, aiSources } = window.ResourceCatalog;
 const { sources: gasSources, categories: gasCategories } = window.GasProjectCatalog;
 
+const socialProfiles = window.SocialProfiles || [];
 const resourceCategoryOrder = {
+  social: ["政界 · 东亚", "政界 · 东南亚", "政界 · 南亚", "政界 · 欧洲", "政界 · 北美", "政界 · 拉美", "政界 · 中东", "政界 · 非洲", "国际组织与央行", "经济与公共政策", "财经与产业", "科技与科研"],
   gas: gasCategories,
   journals: [
     "检索入口与工作论文",
@@ -312,6 +314,9 @@ const els = {
   scholarPanel: document.querySelector("#scholarsPanel"),
   thinkTankPanel: document.querySelector("#thinkTankPanel"),
   newsPanel: document.querySelector("#newsPanel"),
+  socialPanel: document.querySelector("#socialPanel"),
+  socialGrid: document.querySelector("#socialGrid"),
+  socialCount: document.querySelector("#socialCount"),
   governmentPanel: document.querySelector("#governmentPanel"),
   aiPanel: document.querySelector("#aiPanel"),
   documentsPanel: document.querySelector("#documentsPanel"),
@@ -339,6 +344,7 @@ const modePlaceholders = {
   scholars: "搜索学者姓名、学科或研究方向",
   thinktanks: "搜索智库、地区或议题",
   news: "搜索新闻来源、地区或语言",
+  social: "搜索人物姓名、地区、领域或平台",
   governments: "搜索国家、部委、统计或政策网站",
   ai: "搜索AI机构、模型、公告或研究方向",
   documents: "搜索本地文献名、格式或路径"
@@ -350,6 +356,7 @@ const filterTitles = {
   scholars: "学者领域",
   thinktanks: "智库分类",
   news: "新闻分类",
+  social: "人物分类",
   governments: "政府分类",
   ai: "AI分类",
   documents: "文件夹"
@@ -362,6 +369,7 @@ const modePanels = [
   ["scholars", els.scholarPanel],
   ["thinktanks", els.thinkTankPanel],
   ["news", els.newsPanel],
+  ["social", els.socialPanel],
   ["governments", els.governmentPanel],
   ["ai", els.aiPanel],
   ["documents", els.documentsPanel]
@@ -487,6 +495,7 @@ function modeItems(mode) {
   if (mode === "scholars") return scholars;
   if (mode === "thinktanks") return thinkTanks;
   if (mode === "news") return newsSources;
+  if (mode === "social") return socialProfiles;
   if (mode === "governments") return governmentSites;
   if (mode === "ai") return aiSources;
   if (mode === "documents") return localDocuments;
@@ -706,6 +715,7 @@ function render() {
   renderScholars();
   renderThinkTanks();
   renderNewsSources();
+  renderSocialProfiles();
   renderGovernmentSites();
   renderAiSources();
   renderGasSources();
@@ -1238,6 +1248,11 @@ function renderNewsSources() {
   );
 }
 
+function renderSocialProfiles() {
+  renderDirectoryCards(filteredDirectoryItems(socialProfiles, "social"), els.socialGrid, els.socialCount,
+    "没有匹配的人物。试试搜索姓名、地区或平台。", "social");
+}
+
 function renderGovernmentSites() {
   renderDirectoryCards(
     filteredDirectoryItems(governmentSites, "governments"),
@@ -1307,6 +1322,7 @@ function bindEvents() {
     renderScholars();
     renderThinkTanks();
     renderNewsSources();
+  renderSocialProfiles();
     renderGovernmentSites();
     renderAiSources();
     renderGasSources();
